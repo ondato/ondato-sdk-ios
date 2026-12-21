@@ -3,7 +3,12 @@
 ## Table of contents
 
 * [Overview](#overview)
+* [Important notes](#important-notes)
 * [Getting started](#getting-started)
+  * [App permissions](#1-app-permissions)
+  * [Installation](#2-installation)
+  * [Debugging your app](#debugging-your-app)
+  * [Initializing and configuring the SDK](#3-initializing-and-configuring-the-sdk)
 * [Configuration](#configuration)
 * [JSON Configuration](#json-configuration)
 * [Starting the flow](#starting-the-flow)
@@ -12,6 +17,7 @@
 * [Customising SDK](#customising-sdk)
 * [Localization](#localization)
 * [Logs](#logs)
+* [Available failure statuses](#available-failure-statuses)
 * [Old version V2](#old-version-v2)
 
 
@@ -23,6 +29,7 @@ This SDK provides a drop-in set of screens and tools for iOS applications to all
 - Modular design to help you seamlessly integrate the photo/video-capturing process into your application flow
 - Advanced image quality detection technology to ensure the quality of the captured images meets the requirement of the Ondato identity verification process, guaranteeing the best success rate
 - Direct image upload to the Ondato service, to simplify integration\*
+- User verification with digital ID services which can be embedded into the identity verification process
 
 \* Note: the SDK is only responsible for capturing and uploading photos/videos. You still need to access the [Ondato API](https://ondato.atlassian.net/wiki/spaces/PUB/pages/2334359560/Customer+onboarding+KYC+mobile+SDK+integration) to create and manage checks.
 
@@ -70,47 +77,57 @@ If you use `OndatoNFC`, your app also needs:
 </array>
 ```
 
+#### Redirect schemes (for digital ID, optional)
+
+If your flows use authentication signing with digital ID providers, the provider's page opens in a secure browser sheet and returns the user to your app through a custom URL scheme. Register `<your app's bundle ID>.ondato-trinsic-ios-redirect` under URL Types (`CFBundleURLTypes`) in your app's `Info.plist`:
+```
+<key>CFBundleURLTypes</key>
+<array>
+    <dict>
+        <key>CFBundleURLSchemes</key>
+        <array>
+            <string>$(PRODUCT_BUNDLE_IDENTIFIER).ondato-trinsic-ios-redirect</string>
+        </array>
+    </dict>
+</array>
+```
+If your `Info.plist` already has `CFBundleURLTypes`, add the `dict` to the existing array.
+
+Without the URL scheme, providers that are confirmed in another app on the same device (e.g. a bank app) can't return the user to your app.
+
 ### 2. Installation 
+
+The SDK is distributed with Swift Package Manager. In Xcode, go to **File → Add Package Dependencies…**, enter `https://github.com/ondato/ondato-sdk-ios` and add the package products you need to your app target. In a `Package.swift`:
+```swift
+.package(url: "https://github.com/ondato/ondato-sdk-ios", from: "3.7.0")
+```
 
 > [!IMPORTANT]
 > Most, if not all configurations have automatic document capture (`OndatoAutocapture`) enabled for identity verification flows inside internal systems **by default**. If your flow uses automatic document capture and `OndatoAutocapture` is not integrated, you will get missing module errors.
 
-### SPM
+There are two ways to add the SDK:
+1. `OndatoSDK` (recommended), which already contains `OndatoAutocapture`.
+2. `OndatoSDKCore`, which does not contain `OndatoAutocapture`. Use it if your flows do not use automatic document capture, or add the `OndatoAutocapture` product alongside it.
 
-Add the `OndatoSDK` package product to your target.
+**You do not need to add either `OndatoSDKCore` or `OndatoAutocapture` if `OndatoSDK` is used.**
 
 The following package products need to be added separately, as per need:
-* `OndatoAutocapture` - automatic document capture. **With SPM, `OndatoSDK` does not include `OndatoAutocapture`**, so add it if your flows use automatic document capture.
 * `OndatoNFC` - NFC chip reading
 * `OndatoScreenRecorder` - screen recording
 
 ### CocoaPods
 
-There are two ways to integrate the SDK with CocoaPods:
-1. `OndatoSDK`, which already contains `OndatoAutocapture`:
-```
-pod 'OndatoSDK'
-```
-2. `OndatoSDK-Core`, which does not contain `OndatoAutocapture`. Use it if your flows do not use automatic document capture, or add `OndatoAutocapture` alongside it:
-```
-pod 'OndatoSDK-Core'
-pod 'OndatoAutocapture'
-```
+CocoaPods is no longer supported. **3.6.3 is the last version published to CocoaPods**; 3.7.0 and later are available with Swift Package Manager only.
 
-**You do not need to add either `OndatoSDK-Core` or `OndatoAutocapture` if `OndatoSDK` is used.**
+To migrate, remove the Ondato pods from your `Podfile`, run `pod install`, and add the matching package products as described above:
 
-`OndatoNFC` and `OndatoScreenRecorder` need to be added separately:
-* If you use NFC functionality provided by `Ondato` add
-```
-pod 'OndatoNFC'
-```
-to your podfile
-
-* If you use Screen Recorder functionality provided by `Ondato` add
-```
-pod 'OndatoScreenRecorder'
-```
-to your podfile
+| Pod | Package product |
+|---|---|
+| `OndatoSDK` | `OndatoSDK` |
+| `OndatoSDK-Core` | `OndatoSDKCore` |
+| `OndatoAutocapture` | `OndatoAutocapture` |
+| `OndatoNFC` | `OndatoNFC` |
+| `OndatoScreenRecorder` | `OndatoScreenRecorder` |
 
 ### Debugging your app
 
@@ -122,12 +139,13 @@ To debug the face capture step, replace the FaceTec framework with FaceTec's dev
 
    | SDK version | FaceTec SDK | Development framework |
    |---|---|---|
-   | 3.6.3 | 9.7.147 | [`FaceTecSDKForDevelopment.xcframework.zip`](https://github.com/ondato/ondato-sdk-ios/releases/download/3.6.3/FaceTecSDKForDevelopment.xcframework.zip) |
+   | 3.7.0 | 10.1.33 | `FaceTecSDKForDevelopment-10.1.33.zip` |
+   | 3.6.3 | 9.7.147 | [`FaceTecSDKForDevelopment-9.7.147.zip`](https://github.com/ondato/ondato-sdk-ios/releases/download/3.6.3/FaceTecSDKForDevelopment-9.7.147.zip) |
    | 3.6.0 – 3.6.2 | 9.7.137 | [`FaceTecSDKForDevelopment-9.7.137.zip`](https://github.com/ondato/ondato-sdk-ios/releases/download/3.6.2/FaceTecSDKForDevelopment-9.7.137.zip) |
 
    The development framework must be the same FaceTec version as the one bundled with the SDK.
    * Do **not** add it to your target or link it — the script below handles it.
-2. In your app target, go to **Build Phases**, add **New Run Script Phase** and move it to the **very end** (after `Embed Frameworks` / `[CP] Embed Pods Frameworks`). Untick **Based on dependency analysis** and paste:
+2. In your app target, go to **Build Phases**, add **New Run Script Phase** and move it to the **very end** (after `Embed Frameworks`). Untick **Based on dependency analysis** and paste:
 ```sh
 # Ondato SDK: use the FaceTec development framework for Debug device builds,
 # so the app can be debugged. Release builds and archives keep the production framework.
@@ -155,9 +173,6 @@ echo "FaceTecSDK: framework replaced with FaceTecSDKForDevelopment"
 3. In your app target's **Build Settings**, set **User Script Sandboxing** (`ENABLE_USER_SCRIPT_SANDBOXING`) to **No**.
 4. Clean and build for a device. The build log should contain `FaceTecSDK: framework replaced with FaceTecSDKForDevelopment`.
 
-> [!NOTE]
-> If you use CocoaPods, check the phase is still the last one after `pod install`.
-
 > [!WARNING]
 > Never ship the development framework. The script only runs for the `Debug` configuration on devices and is skipped when archiving.
 
@@ -168,7 +183,8 @@ If you don't need to debug the face capture step, you can instead disable **Debu
 #### Swift
 
 ```swift
-// Use provided initializer
+// Use the provided initializer. Each verification ID can be used only once;
+// after the SDK is closed, generate a new verification ID before starting it again.
 Ondato.sdk.setIdentityVerificationId("<Verification Id>")
 ```
 ## Configuration
@@ -203,15 +219,10 @@ class OndatoFlowConfiguration {
     var disablePdfFileUpload: Bool = false
     var switchPrimaryButtons: Bool = false
     var showComplianceTextDocSelect: Bool = false
-    var enableAgreeButtonAfterScrolling: Bool = true
-    var termsAgreementButtonTimeout: Double = 0
 }
 ```
 
-* `enableAgreeButtonAfterScrolling` - the consent screen's agree button stays disabled until the user has scrolled through the terms. A tooltip explains why the button is disabled.
-* `termsAgreementButtonTimeout` - time in seconds before the consent screen's agree button becomes enabled. `0` means no timeout.
-
-If both are set, the agree button is enabled only after the user has scrolled to the end **and** the timeout has passed.
+Consent screen rules (scroll to the end of the text, and the delay before the agree button becomes enabled) are configured in the Admin Centre. If both are set, the agree button is enabled only after the user has scrolled to the end **and** the delay has passed. The deprecated `enableAgreeButtonAfterScrolling` and `termsAgreementButtonTimeout` properties are ignored.
 
 To provide custom resources configure corresponding property of `OndatoResources`
 ```swift
@@ -225,8 +236,13 @@ For custom `animations`:
 ```swift
 class OndatoAnimations {
     var waitingScreenAnimationFilePath: String?
+    var sessionExpirationAnimationFilePath: String?
+    var nfcScreenPassportAnimationFilePath: String?
+    var nfcScreenIdCardAnimationFilePath: String?
 }
 ```
+
+* `sessionExpirationAnimationFilePath` - Lottie JSON shown on the "session is ending soon" pop-up. Layers named `baseColor` are tinted with the primary colour.
 
 For custom `fonts` (`Note`: if you provide custom font via `OndatoResources.fonts`, JSON configurations related to `fontSize`, `fontWeight` are ignored):
 ```swift
@@ -255,6 +271,19 @@ class OndatoImages {
 ```
 `note` Ondato document types and parts listed here: [Ondato document types](#ondato-document-types)
 
+For NFC capture screen UIImage illustration use `` nfcCaptureInstructions[.passport][.nfc] `` and `` nfcCaptureInstructions[.idCard][.nfc] ``dictionary values.
+NFC screen animations override UIImage illustrations, so if you want to use UIImage illustration instead of animation set animation value to nil. 
+For example:
+```swift
+Ondato.sdk.resources.animations.nfcScreenPassportAnimationFilePath = nil
+Ondato.sdk.resources.animations.nfcScreenIdCardAnimationFilePath = nil
+Ondato.sdk.resources.images.nfcCaptureInstructions =
+[
+    .passport: [.nfc: image1],
+    .idCard:   [.nfc: image2]
+]
+```
+If you want tint for UIImage set image.withRenderingMode(.alwaysTemplate)). Tint value is applied from the "primaryColor" JSON configuration.
 ## JSON configuration
 To configure UI provide a JSON object via public `setWhitelabel(_ data: Data) throws` method. Ondato SDK supports the following values inside the whitelabel JSON file (A more detailed customization document can be found [here](https://ondato.atlassian.net/wiki/spaces/PUB/pages/3092938754/Mobile+SDK+Whitelabeling)
 ):
@@ -602,7 +631,6 @@ class OndatoLoadingViewControllerType: UIViewController {
 
 class OndatoCompletionViewControllerType: UIViewController {
     var closeButtonPressed: (() -> Void)?
-    var restartButtonPressed: (() -> Void)?
 }
 
 class OndatoInstructionViewControllerType: UIViewController {
@@ -756,20 +784,22 @@ OndatoLog.shared.logs // returns [String]
 
 ## Available failure statuses
 
-| Status name                 | Status message                                                    |
-|-----------------------------|-------------------------------------------------------------------|
-| badFlowSetup                | “The setup has no steps or is misconfigured“                      |
-| consentDeclined             | “User has declined consent”                                       |
-| failureExit                 | “Process failed by rejection, cancelled by user”                  |
-| invalidID                   | “Invalid session ID or access token provided”                     |
-| unauthorized                | “Session ID does not have access to this resource”                |
-| internalServerError         | “Internal server error”                                           |
-| aborted                     | “User has aborted the process”                                    |
-| nfcNotSupported             | “NFC is not supported in NFC mandatory or optional mode”          |
-| recorderFailure             | “Screen recorder cannot be started on the device”                 |
-| tooManyAttempts             | “Number of max attempts reached when trying to authenticate face” |
-| noAvailableDocumentTypes    | “The setup has no available document types”                       |
-| generic                     | “Unknown error”                                                   |
+| Status name              | Status message                                                              |
+|--------------------------|-----------------------------------------------------------------------------|
+| badFlowSetup             | “The setup has no steps or is misconfigured”                                |
+| consentDeclined          | “User has declined consent”                                                 |
+| failureExit              | “Process failed by rejection”                                               |
+| invalidID                | “Invalid session ID or access token provided”                               |
+| unauthorized             | “Session ID does not have access to this resource”                          |
+| internalServerError      | “Internal server error”                                                     |
+| aborted                  | “User has aborted the process”                                              |
+| nfcNotSupported          | “NFC is not supported in NFC mandatory or optional mode”                    |
+| recorderFailure          | “Screen recorder cannot be started on the device”                           |
+| tooManyAttempts          | “Number of max attempts reached when trying to authenticate face”           |
+| tooManyAttemptsDigitalID | “Number of max attempts reached when trying to pass digital identification” |
+| noAvailableDocumentTypes | “The setup has no available document types”                                 |
+| generic                  | “Unknown error”                                                             |
+| sessionExpired           | “Session has expired”                                                       |
 
 ---
 ## Old version V2

@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		9Prlk1d1Y8FJxpmjMY/EWRmPA34=
+		xlCSHvTkFipY5y48ezfB+DkJNsA=
 		</data>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -18,19 +18,19 @@
 		</data>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		L+7P4clqblp/V+aMK7Tv0yiNZjY=
+		rybkdExypLQ/u1DjcXrdrEqwcSs=
 		</data>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		nXdg9UIeD4LcYImgHvr0s2u9ZZk=
+		gBa+ax4uQYdWliyzzHn8LAkOY5A=
 		</data>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		L+7P4clqblp/V+aMK7Tv0yiNZjY=
+		rybkdExypLQ/u1DjcXrdrEqwcSs=
 		</data>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		0AcqQVk44cIltVH7PqeEtR38ykc=
+		NJ9Dfj5/vwUOWmofl2naLxweURg=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -57,28 +57,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fP2SmQ3js2+cpgsgAAag5tyqKflIUWdnvxhQLmIa+Os=
+			e5JEiAJrJ8nGss9eI+o9U80EzfP75Qq1DvDEjnHdT9Y=
 			</data>
 		</dict>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jmr6cVQYe/sxWLFcMi93RFowqdDz7l44VEPaxH0fkMg=
+			RBYS9yzW7TKdY8ZP6/xe7YRtfXNEl3hGam8JXipSjoo=
 			</data>
 		</dict>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			fP2SmQ3js2+cpgsgAAag5tyqKflIUWdnvxhQLmIa+Os=
+			e5JEiAJrJ8nGss9eI+o9U80EzfP75Qq1DvDEjnHdT9Y=
 			</data>
 		</dict>
 		<key>Modules/OndatoNFC.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			M38pi8GM+nmkERS+z2QD2uhvTG7OesnPkfG8OiAp96k=
+			vF9TW7r0sIkZ1ztxtAJ4b/qmLhuVvCZhf4qee2c4A0c=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

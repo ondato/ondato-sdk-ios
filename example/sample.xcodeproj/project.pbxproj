@@ -3,11 +3,11 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		BB28848B09640EC8FBC686F5 /* Pods_sample.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7C364C9DAB9DD395C1BF9240 /* Pods_sample.framework */; };
+		4A9ABEBC30D03CA7004E1557 /* OndatoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 4A9ABEBD30D03CA7004E1557 /* OndatoSDK */; };
 		E96D1EF7264AA0140080C9F3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96D1EF6264AA0140080C9F3 /* AppDelegate.swift */; };
 		E96D1EFB264AA0140080C9F3 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96D1EFA264AA0140080C9F3 /* ViewController.swift */; };
 		E96D1EFE264AA0140080C9F3 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E96D1EFC264AA0140080C9F3 /* Main.storyboard */; };
@@ -16,9 +16,6 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		7C364C9DAB9DD395C1BF9240 /* Pods_sample.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_sample.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		BEDCC717B255E1E86E96DCCC /* Pods-sample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-sample.release.xcconfig"; path = "Target Support Files/Pods-sample/Pods-sample.release.xcconfig"; sourceTree = "<group>"; };
-		E25CBACFA57FEB5003ED82C8 /* Pods-sample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-sample.debug.xcconfig"; path = "Target Support Files/Pods-sample/Pods-sample.debug.xcconfig"; sourceTree = "<group>"; };
 		E96D1EF3264AA0140080C9F3 /* sample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = sample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E96D1EF6264AA0140080C9F3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		E96D1EFA264AA0140080C9F3 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -33,37 +30,18 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				BB28848B09640EC8FBC686F5 /* Pods_sample.framework in Frameworks */,
+				4A9ABEBC30D03CA7004E1557 /* OndatoSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		6302FAB704FB6FC91619E5D4 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				E25CBACFA57FEB5003ED82C8 /* Pods-sample.debug.xcconfig */,
-				BEDCC717B255E1E86E96DCCC /* Pods-sample.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
-		BBCBF3D0CCC37EAAACD80463 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				7C364C9DAB9DD395C1BF9240 /* Pods_sample.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
 		E96D1EEA264AA0140080C9F3 = {
 			isa = PBXGroup;
 			children = (
 				E96D1EF5264AA0140080C9F3 /* sample */,
 				E96D1EF4264AA0140080C9F3 /* Products */,
-				6302FAB704FB6FC91619E5D4 /* Pods */,
-				BBCBF3D0CCC37EAAACD80463 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -95,17 +73,19 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = E96D1F07264AA0150080C9F3 /* Build configuration list for PBXNativeTarget "sample" */;
 			buildPhases = (
-				37229EB1AB54C107723B18B2 /* [CP] Check Pods Manifest.lock */,
 				E96D1EEF264AA0140080C9F3 /* Sources */,
 				E96D1EF0264AA0140080C9F3 /* Frameworks */,
 				E96D1EF1264AA0140080C9F3 /* Resources */,
-				2C6353B4D720C1A0AD8D6FD1 /* [CP] Embed Pods Frameworks */,
+				4AFACE0130D1000000C0FFEE /* Swap FaceTec development framework */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = sample;
+			packageProductDependencies = (
+				4A9ABEBD30D03CA7004E1557 /* OndatoSDK */,
+			);
 			productName = sample;
 			productReference = E96D1EF3264AA0140080C9F3 /* sample.app */;
 			productType = "com.apple.product-type.application";
@@ -133,6 +113,9 @@
 				Base,
 			);
 			mainGroup = E96D1EEA264AA0140080C9F3;
+			packageReferences = (
+				4A9ABEBB30D03CA7004E1557 /* XCLocalSwiftPackageReference ".." */,
+			);
 			productRefGroup = E96D1EF4264AA0140080C9F3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -156,44 +139,24 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		2C6353B4D720C1A0AD8D6FD1 /* [CP] Embed Pods Frameworks */ = {
+		4AFACE0130D1000000C0FFEE /* Swap FaceTec development framework */ = {
 			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-sample/Pods-sample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-sample/Pods-sample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-sample/Pods-sample-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		37229EB1AB54C107723B18B2 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputFileListPaths = (
 			);
 			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
 			);
-			name = "[CP] Check Pods Manifest.lock";
+			name = "Swap FaceTec development framework";
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-sample-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
+			shellScript = "# Ondato SDK: use the FaceTec development framework for Debug device builds,\n# so the app can be debugged. Release builds and archives keep the production framework.\n# See README \"Debugging your app\".\nset -euo pipefail\n\nFACETEC_DEV_XCFRAMEWORK=\"${PROJECT_DIR}/FaceTecSDKForDevelopment.xcframework\"\n\nif [ \"${CONFIGURATION}\" != \"Debug\" ] || [ \"${PLATFORM_NAME}\" != \"iphoneos\" ] || [ \"${ACTION}\" = \"install\" ]; then\n    echo \"FaceTecSDK: skipping development framework swap\"\n    exit 0\nfi\n\nSLICE=\"${FACETEC_DEV_XCFRAMEWORK}/ios-arm64/FaceTecSDK.framework\"\nEMBEDDED_FRAMEWORK=\"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/FaceTecSDK.framework\"\n\nif [ ! -d \"${SLICE}\" ]; then\n    echo \"warning: FaceTecSDKForDevelopment.xcframework not found next to sample.xcodeproj - the app will be terminated when run with the debugger attached. See README \\\"Debugging your app\\\".\"\n    exit 0\nfi\n[ -d \"${EMBEDDED_FRAMEWORK}\" ] || { echo \"error: FaceTecSDK.framework is not embedded yet - move this phase to the end\"; exit 1; }\n\nrsync -a --delete \"${SLICE}/\" \"${EMBEDDED_FRAMEWORK}/\"\ncodesign --force --sign \"${EXPANDED_CODE_SIGN_IDENTITY:-${CODE_SIGN_IDENTITY:--}}\" \\\n    --preserve-metadata=identifier,entitlements,flags \"${EMBEDDED_FRAMEWORK}\"\n\necho \"FaceTecSDK: framework replaced with FaceTecSDKForDevelopment\"\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
@@ -347,14 +310,14 @@
 		};
 		E96D1F08264AA0150080C9F3 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = E25CBACFA57FEB5003ED82C8 /* Pods-sample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = sample/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -368,14 +331,14 @@
 		};
 		E96D1F09264AA0150080C9F3 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BEDCC717B255E1E86E96DCCC /* Pods-sample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = sample/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -409,6 +372,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		4A9ABEBB30D03CA7004E1557 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4A9ABEBD30D03CA7004E1557 /* OndatoSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4A9ABEBB30D03CA7004E1557 /* XCLocalSwiftPackageReference ".." */;
+			productName = OndatoSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = E96D1EEB264AA0140080C9F3 /* Project object */;
 }

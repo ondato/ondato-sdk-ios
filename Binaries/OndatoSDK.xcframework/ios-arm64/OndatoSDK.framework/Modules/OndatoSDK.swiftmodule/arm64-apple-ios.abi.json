@@ -509,6 +509,88 @@
             "fixedbinaryorder": 11
           },
           {
+            "kind": "Var",
+            "name": "tooManyAttemptsDigitalID",
+            "printedName": "tooManyAttemptsDigitalID",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OndatoSDK.OndatoServiceError.Type) -> OndatoSDK.OndatoServiceError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OndatoServiceError",
+                    "printedName": "OndatoSDK.OndatoServiceError",
+                    "usr": "c:@M@OndatoSDK@E@OndatoServiceError"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OndatoSDK.OndatoServiceError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OndatoServiceError",
+                        "printedName": "OndatoSDK.OndatoServiceError",
+                        "usr": "c:@M@OndatoSDK@E@OndatoServiceError"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@OndatoSDK@E@OndatoServiceError@OndatoServiceErrorTooManyAttemptsDigitalID",
+            "mangledName": "$s9OndatoSDK0A12ServiceErrorO24tooManyAttemptsDigitalIDyA2CmF",
+            "moduleName": "OndatoSDK",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 12
+          },
+          {
+            "kind": "Var",
+            "name": "sessionExpired",
+            "printedName": "sessionExpired",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(OndatoSDK.OndatoServiceError.Type) -> OndatoSDK.OndatoServiceError",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OndatoServiceError",
+                    "printedName": "OndatoSDK.OndatoServiceError",
+                    "usr": "c:@M@OndatoSDK@E@OndatoServiceError"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "OndatoSDK.OndatoServiceError.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "OndatoServiceError",
+                        "printedName": "OndatoSDK.OndatoServiceError",
+                        "usr": "c:@M@OndatoSDK@E@OndatoServiceError"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "c:@M@OndatoSDK@E@OndatoServiceError@OndatoServiceErrorSessionExpired",
+            "mangledName": "$s9OndatoSDK0A12ServiceErrorO14sessionExpiredyA2CmF",
+            "moduleName": "OndatoSDK",
+            "declAttributes": [
+              "ObjC"
+            ],
+            "fixedbinaryorder": 13
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(rawValue:)",
@@ -3086,6 +3168,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -3191,6 +3283,23 @@
         "kind": "Import",
         "name": "AVFoundation",
         "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "AuthenticationServices",
+        "printedName": "AuthenticationServices",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
       },
@@ -3320,6 +3429,357 @@
                 "declKind": "Accessor",
                 "usr": "s:9OndatoSDK0A10AnimationsC30waitingScreenAnimationFilePathSSSgvM",
                 "mangledName": "$s9OndatoSDK0A10AnimationsC30waitingScreenAnimationFilePathSSSgvM",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sessionExpirationAnimationFilePath",
+            "printedName": "sessionExpirationAnimationFilePath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(py)sessionExpirationAnimationFilePath",
+            "mangledName": "$s9OndatoSDK0A10AnimationsC34sessionExpirationAnimationFilePathSSSgvp",
+            "moduleName": "OndatoSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(im)sessionExpirationAnimationFilePath",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC34sessionExpirationAnimationFilePathSSSgvg",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(im)setSessionExpirationAnimationFilePath:",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC34sessionExpirationAnimationFilePathSSSgvs",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9OndatoSDK0A10AnimationsC34sessionExpirationAnimationFilePathSSSgvM",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC34sessionExpirationAnimationFilePathSSSgvM",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "nfcScreenPassportAnimationFilePath",
+            "printedName": "nfcScreenPassportAnimationFilePath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(py)nfcScreenPassportAnimationFilePath",
+            "mangledName": "$s9OndatoSDK0A10AnimationsC34nfcScreenPassportAnimationFilePathSSSgvp",
+            "moduleName": "OndatoSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(im)nfcScreenPassportAnimationFilePath",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC34nfcScreenPassportAnimationFilePathSSSgvg",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(im)setNfcScreenPassportAnimationFilePath:",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC34nfcScreenPassportAnimationFilePathSSSgvs",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9OndatoSDK0A10AnimationsC34nfcScreenPassportAnimationFilePathSSSgvM",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC34nfcScreenPassportAnimationFilePathSSSgvM",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "nfcScreenIdCardAnimationFilePath",
+            "printedName": "nfcScreenIdCardAnimationFilePath",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(py)nfcScreenIdCardAnimationFilePath",
+            "mangledName": "$s9OndatoSDK0A10AnimationsC32nfcScreenIdCardAnimationFilePathSSSgvp",
+            "moduleName": "OndatoSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(im)nfcScreenIdCardAnimationFilePath",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC32nfcScreenIdCardAnimationFilePathSSSgvg",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@OndatoSDK@objc(cs)OndatoAnimations(im)setNfcScreenIdCardAnimationFilePath:",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC32nfcScreenIdCardAnimationFilePathSSSgvs",
+                "moduleName": "OndatoSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:9OndatoSDK0A10AnimationsC32nfcScreenIdCardAnimationFilePathSSSgvM",
+                "mangledName": "$s9OndatoSDK0A10AnimationsC32nfcScreenIdCardAnimationFilePathSSSgvM",
                 "moduleName": "OndatoSDK",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -3478,6 +3938,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "PhotosUI",
         "printedName": "PhotosUI",
         "declKind": "Import",
@@ -3492,6 +3962,26 @@
         "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -6747,6 +7237,13 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -7378,6 +7875,40 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
         "kind": "TypeDecl",
         "name": "ConsentFormatter",
         "printedName": "ConsentFormatter",
@@ -7433,6 +7964,41 @@
             "mangledName": "$ss9EscapableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Lottie",
+        "printedName": "Lottie",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK"
       },
       {
         "kind": "Import",
@@ -7495,6 +8061,16 @@
         "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "TypeDecl",
@@ -7720,17 +8296,30 @@
       },
       {
         "kind": "Import",
-        "name": "FaceTecSDK",
-        "printedName": "FaceTecSDK",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
-        "moduleName": "OndatoSDK"
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -7758,16 +8347,6 @@
         "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "OndatoSDK",
-        "declAttributes": [
-          "RawDocComment"
-        ]
       },
       {
         "kind": "Import",
@@ -7855,6 +8434,16 @@
         "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -9573,6 +10162,16 @@
       },
       {
         "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -9606,6 +10205,16 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "OndatoSDK",
         "declAttributes": [
@@ -9677,6 +10286,26 @@
         "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -10903,6 +11532,26 @@
       },
       {
         "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -11489,6 +12138,16 @@
       },
       {
         "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -11534,6 +12193,16 @@
         "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -13391,13 +14060,6 @@
       },
       {
         "kind": "Import",
-        "name": "FaceTecSDK",
-        "printedName": "FaceTecSDK",
-        "declKind": "Import",
-        "moduleName": "OndatoSDK"
-      },
-      {
-        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -14149,6 +14811,16 @@
         "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "OndatoSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
@@ -15570,12 +16242,14 @@
             "usr": "s:9OndatoSDK0A28CompletionViewControllerTypeC20restartButtonPressedyycSgvp",
             "mangledName": "$s9OndatoSDK0A28CompletionViewControllerTypeC20restartButtonPressedyycSgvp",
             "moduleName": "OndatoSDK",
+            "deprecated": true,
             "declAttributes": [
               "HasInitialValue",
               "Preconcurrency",
               "Custom",
               "HasStorage",
-              "AccessControl"
+              "AccessControl",
+              "Available"
             ],
             "hasStorage": true,
             "accessors": [
@@ -15675,7 +16349,11 @@
                 "usr": "s:9OndatoSDK0A28CompletionViewControllerTypeC20restartButtonPressedyycSgvM",
                 "mangledName": "$s9OndatoSDK0A28CompletionViewControllerTypeC20restartButtonPressedyycSgvM",
                 "moduleName": "OndatoSDK",
+                "deprecated": true,
                 "implicit": true,
+                "declAttributes": [
+                  "Available"
+                ],
                 "accessorKind": "_modify"
               }
             ]
@@ -17215,6 +17893,56 @@
       },
       {
         "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -17256,6 +17984,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -17279,6 +18017,16 @@
         "moduleName": "OndatoSDK",
         "declAttributes": [
           "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "OndatoSDK",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -18389,11 +19137,13 @@
             "usr": "c:@M@OndatoSDK@objc(cs)OndatoFlowConfiguration(py)enableAgreeButtonAfterScrolling",
             "mangledName": "$s9OndatoSDK0A17FlowConfigurationC31enableAgreeButtonAfterScrollingSbvp",
             "moduleName": "OndatoSDK",
+            "deprecated": true,
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
               "AccessControl",
-              "ObjC"
+              "ObjC",
+              "Available"
             ],
             "hasStorage": true,
             "accessors": [
@@ -18461,7 +19211,11 @@
                 "usr": "s:9OndatoSDK0A17FlowConfigurationC31enableAgreeButtonAfterScrollingSbvM",
                 "mangledName": "$s9OndatoSDK0A17FlowConfigurationC31enableAgreeButtonAfterScrollingSbvM",
                 "moduleName": "OndatoSDK",
+                "deprecated": true,
                 "implicit": true,
+                "declAttributes": [
+                  "Available"
+                ],
                 "accessorKind": "_modify"
               }
             ]
@@ -18482,11 +19236,13 @@
             "usr": "c:@M@OndatoSDK@objc(cs)OndatoFlowConfiguration(py)termsAgreementButtonTimeout",
             "mangledName": "$s9OndatoSDK0A17FlowConfigurationC27termsAgreementButtonTimeoutSdvp",
             "moduleName": "OndatoSDK",
+            "deprecated": true,
             "declAttributes": [
               "HasInitialValue",
               "HasStorage",
               "AccessControl",
-              "ObjC"
+              "ObjC",
+              "Available"
             ],
             "hasStorage": true,
             "accessors": [
@@ -18554,7 +19310,11 @@
                 "usr": "s:9OndatoSDK0A17FlowConfigurationC27termsAgreementButtonTimeoutSdvM",
                 "mangledName": "$s9OndatoSDK0A17FlowConfigurationC27termsAgreementButtonTimeoutSdvM",
                 "moduleName": "OndatoSDK",
+                "deprecated": true,
                 "implicit": true,
+                "declAttributes": [
+                  "Available"
+                ],
                 "accessorKind": "_modify"
               }
             ]
@@ -18962,16 +19722,6 @@
             "usr": "s:SH",
             "mangledName": "$sSH"
           }
-        ]
-      },
-      {
-        "kind": "Import",
-        "name": "FaceTecSDK",
-        "printedName": "FaceTecSDK",
-        "declKind": "Import",
-        "moduleName": "OndatoSDK",
-        "declAttributes": [
-          "RawDocComment"
         ]
       },
       {
@@ -22249,6 +22999,20 @@
       "value": "11"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Public\/Error\/OndatoServiceError.swift",
+      "kind": "IntegerLiteral",
+      "offset": 373,
+      "length": 24,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Public\/Error\/OndatoServiceError.swift",
+      "kind": "IntegerLiteral",
+      "offset": 407,
+      "length": 14,
+      "value": "13"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/TintedLottieView.swift",
       "kind": "Dictionary",
       "offset": 374,
@@ -22275,6 +23039,34 @@
       "offset": 3257,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ProofOfAddress\/UploadDocument\/POAUploadView.swift",
+      "kind": "StringLiteral",
+      "offset": 7300,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ProofOfAddress\/UploadDocument\/POAUploadView.swift",
+      "kind": "StringLiteral",
+      "offset": 7342,
+      "length": 6,
+      "value": "\"0 MB\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ProofOfAddress\/UploadDocument\/POAUploadView.swift",
+      "kind": "StringLiteral",
+      "offset": 7415,
+      "length": 10,
+      "value": "\"notValid\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ProofOfAddress\/UploadDocument\/POAUploadView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7443,
+      "length": 4,
+      "value": "true"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Guidelines\/DialogGuidelinesViewController.swift",
@@ -22431,23 +23223,58 @@
       "value": "9.0"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1033,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionViewModel.swift",
+      "kind": "Array",
+      "offset": 1166,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionViewModel.swift",
+      "kind": "Array",
+      "offset": 1912,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionViewModel.swift",
+      "kind": "Array",
+      "offset": 1996,
+      "length": 2,
+      "value": "[]"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/ConsentConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 455,
+      "offset": 468,
       "length": 14,
       "value": "\"translations\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/ConsentConfiguration.swift",
+      "kind": "IntegerLiteral",
+      "offset": 617,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/ConsentConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 576,
+      "offset": 697,
       "length": 9,
       "value": "\"Default\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/ConsentConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 608,
+      "offset": 729,
       "length": 8,
       "value": "\"Custom\""
     },
@@ -22529,6 +23356,27 @@
       "value": "4"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/IDVCoordinator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1341,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/IDVCoordinator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1377,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/IDVCoordinator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1511,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Guidelines\/DialogGuidelinesViewModel.swift",
       "kind": "StringLiteral",
       "offset": 2272,
@@ -22559,63 +23407,56 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 460,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
-      "kind": "Array",
-      "offset": 603,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
-      "kind": "Array",
-      "offset": 968,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1106,
+      "offset": 593,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 1727,
+      "offset": 975,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 1781,
+      "offset": 1100,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 1843,
+      "offset": 1721,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 1884,
+      "offset": 1775,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1837,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1878,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/KYCCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 10608,
+      "offset": 11066,
       "length": 5,
       "value": "false"
     },
@@ -22639,6 +23480,20 @@
       "offset": 748,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoAnimations.swift",
+      "kind": "StringLiteral",
+      "offset": 1670,
+      "length": 28,
+      "value": "\"animation_passport_sliding\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoAnimations.swift",
+      "kind": "StringLiteral",
+      "offset": 1721,
+      "length": 22,
+      "value": "\"animation_id_sliding\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ProofOfAddress\/UploadTypeSelection\/POATypeSelectionViewModel.swift",
@@ -22779,6 +23634,13 @@
       "offset": 1089,
       "length": 12,
       "value": "\"2022-01-01\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/AuthSignatureTextField.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3637,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/CaptureScreen\/OndatoCaptureViewController.swift",
@@ -22926,6 +23788,13 @@
       "offset": 282,
       "length": 1,
       "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/Buttons\/OndatoSwiftUIBackButton.swift",
+      "kind": "IntegerLiteral",
+      "offset": 684,
+      "length": 2,
+      "value": "50"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/OndatoFlowDelegate+OndatoInstructionViewControllerType.swift",
@@ -23217,98 +24086,112 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 1288,
+      "offset": 1349,
       "length": 25,
       "value": "\"ondato-tutorial-warning\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 1547,
+      "offset": 1608,
       "length": 19,
       "value": "\"ondato-arrow-left\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 1799,
+      "offset": 1860,
       "length": 22,
       "value": "\"ondato_chevron_right\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2063,
+      "offset": 2124,
       "length": 7,
       "value": "\"xmark\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2139,
+      "offset": 2200,
       "length": 13,
       "value": "\"ondato_logo\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2370,
+      "offset": 2431,
       "length": 27,
       "value": "\"ondato-arrow-right-circle\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2509,
+      "offset": 2570,
       "length": 22,
       "value": "\"ondato_document_icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2646,
+      "offset": 2707,
       "length": 18,
       "value": "\"ondato-file-icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2782,
+      "offset": 2843,
       "length": 20,
       "value": "\"ondato_no_internet\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2890,
+      "offset": 2951,
       "length": 21,
       "value": "\"ondato_success-icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "StringLiteral",
-      "offset": 2958,
+      "offset": 3019,
       "length": 19,
       "value": "\"ondato_error-icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
+      "kind": "StringLiteral",
+      "offset": 3112,
+      "length": 10,
+      "value": "\"mobileId\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
+      "kind": "StringLiteral",
+      "offset": 3150,
+      "length": 5,
+      "value": "\"sms\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "IntegerLiteral",
-      "offset": 6766,
+      "offset": 6950,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "IntegerLiteral",
-      "offset": 7023,
+      "offset": 7207,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Resources\/OndatoImages.swift",
       "kind": "IntegerLiteral",
-      "offset": 7035,
+      "offset": 7219,
       "length": 2,
       "value": "24"
     },
@@ -23364,9 +24247,16 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/FaceTec\/FaceTecConfigurationService.swift",
       "kind": "StringLiteral",
-      "offset": 211,
-      "length": 23,
-      "value": "\"\/v1\/face-tec\/sessions\""
+      "offset": 209,
+      "length": 24,
+      "value": "\"\/v1\/face-tec\/handshake\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/FaceTec\/FaceTecConfigurationService.swift",
+      "kind": "StringLiteral",
+      "offset": 263,
+      "length": 22,
+      "value": "\"\/v1\/face-tec\/session\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/FocusableButton.swift",
@@ -23495,27 +24385,6 @@
       "value": "\"documentTypeParts\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/LottieAnimation.swift",
-      "kind": "StringLiteral",
-      "offset": 59,
-      "length": 30,
-      "value": "\"animation_passport-nfc-cover\""
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/LottieAnimation.swift",
-      "kind": "StringLiteral",
-      "offset": 117,
-      "length": 34,
-      "value": "\"animation_passport-nfc-back-page\""
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/LottieAnimation.swift",
-      "kind": "StringLiteral",
-      "offset": 179,
-      "length": 34,
-      "value": "\"animation_passport-nfc-main-page\""
-    },
-    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/KYC\/AdditionalDocument.swift",
       "kind": "StringLiteral",
       "offset": 337,
@@ -23539,21 +24408,21 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Utilities\/Extensions\/UILabel.swift",
       "kind": "IntegerLiteral",
-      "offset": 4522,
+      "offset": 4544,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRView.swift",
       "kind": "StringLiteral",
-      "offset": 2485,
+      "offset": 2496,
       "length": 18,
       "value": "\"GDPR – default\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRView.swift",
       "kind": "StringLiteral",
-      "offset": 2522,
+      "offset": 2533,
       "length": 134,
       "value": "\"<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. By tapping <b>Accept<\/b> you agree to the terms.<\/p>\""
     },
@@ -23649,6 +24518,20 @@
       "value": "24.0"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/FaceCapture\/FaceScanner.swift",
+      "kind": "FloatLiteral",
+      "offset": 10447,
+      "length": 3,
+      "value": "0.3"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/FaceCapture\/FaceScanner.swift",
+      "kind": "BooleanLiteral",
+      "offset": 11611,
+      "length": 4,
+      "value": "true"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/OndatoTintedImageView.swift",
       "kind": "BooleanLiteral",
       "offset": 498,
@@ -23675,6 +24558,160 @@
       "offset": 369,
       "length": 11,
       "value": "\"isEnabled\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 562,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 576,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1848,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1880,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1916,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1946,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1993,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1997,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2045,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2092,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2622,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2657,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2731,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2808,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2858,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2898,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3271,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationMonitor.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10004,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationSignal.swift",
+      "kind": "StringLiteral",
+      "offset": 854,
+      "length": 30,
+      "value": "\"IdentityVerificationNotFound\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationSignal.swift",
+      "kind": "IntegerLiteral",
+      "offset": 947,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationSignal.swift",
+      "kind": "BooleanLiteral",
+      "offset": 976,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Features\/SessionExpiration\/SessionExpirationSignal.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1008,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/Configuration\/OndatoConsentAppearance.swift",
@@ -23810,37 +24847,58 @@
       "value": "\"padding-bottom:\""
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/SessionExpiration\/SessionExpirationWarningPresenter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2517,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/KYC\/KYCConfiguration\/KYCConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 564,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/KYC\/KYCConfiguration\/KYCConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 610,
+      "offset": 643,
       "length": 18,
       "value": "\"documentSettings\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/KYC\/KYCConfiguration\/KYCConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 655,
+      "offset": 688,
       "length": 13,
       "value": "\"nfcSettings\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/KYC\/KYCConfiguration\/KYCConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 696,
+      "offset": 729,
       "length": 18,
       "value": "\"faceScanSettings\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/KYC\/KYCConfiguration\/KYCConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 737,
+      "offset": 770,
       "length": 16,
       "value": "\"resultsWaiting\""
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/KYC\/KYCConfiguration\/KYCConfiguration.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2195,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/AdditionalDocumentCapture\/ProofOfAddressFlowCoordinator.swift",
       "kind": "Array",
-      "offset": 411,
+      "offset": 434,
       "length": 2,
       "value": "[]"
     },
@@ -23943,6 +25001,97 @@
       "value": "16"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 9989,
+      "length": 4,
+      "value": "\"LT\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10001,
+      "length": 5,
+      "value": "\"LTU\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10053,
+      "length": 4,
+      "value": "\"LV\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10065,
+      "length": 5,
+      "value": "\"LVA\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10126,
+      "length": 17,
+      "value": "\"france-identite\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10193,
+      "length": 18,
+      "value": "\"France Identité\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10264,
+      "length": 69,
+      "value": "\"https:\/\/content.trinsic.id\/connect\/integrations\/france-identite.png\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10413,
+      "length": 4,
+      "value": "\"LT\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10496,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 10554,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "Array",
+      "offset": 10617,
+      "length": 17,
+      "value": "[\"LaunchBrowser\"]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10950,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/MethodSelection\/AuthSignatureMethodSelectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 10961,
+      "length": 18,
+      "value": "\"john@example.com\""
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Logs\/LogActionPublisher.swift",
       "kind": "StringLiteral",
       "offset": 153,
@@ -23971,11 +25120,60 @@
       "value": "\"FaceAuthentication\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoNavigationView.swift",
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Utilities\/AutocaptureGeometry.swift",
       "kind": "FloatLiteral",
-      "offset": 622,
+      "offset": 978,
       "length": 4,
-      "value": "24.0"
+      "value": "0.12"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/Utilities\/AutocaptureGeometry.swift",
+      "kind": "FloatLiteral",
+      "offset": 1114,
+      "length": 3,
+      "value": "0.8"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/AuthSignatureSearchableDropdown.swift",
+      "kind": "StringLiteral",
+      "offset": 590,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/AuthSignatureSearchableDropdown.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1109,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/AuthSignatureSearchableDropdown.swift",
+      "kind": "StringLiteral",
+      "offset": 1472,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/AuthSignatureSearchableDropdown.swift",
+      "kind": "StringLiteral",
+      "offset": 6824,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/AuthSignatureSearchableDropdown.swift",
+      "kind": "StringLiteral",
+      "offset": 9122,
+      "length": 4,
+      "value": "\"LT\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/AuthSignatureSearchableDropdown.swift",
+      "kind": "Array",
+      "offset": 9167,
+      "length": 48,
+      "value": "[\"LT\", \"LV\", \"EE\", \"US\", \"DE\", \"FR\", \"PL\", \"SE\"]"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/FocusableTextView.swift",
@@ -23983,13 +25181,6 @@
       "offset": 191,
       "length": 4,
       "value": "true"
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/OndatoAnylineView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 320,
-      "length": 5,
-      "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/CaptureInstructionsView.swift",
@@ -24001,14 +25192,14 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoTextAppearance.swift",
       "kind": "BooleanLiteral",
-      "offset": 1646,
+      "offset": 2045,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoTextAppearance.swift",
       "kind": "BooleanLiteral",
-      "offset": 1673,
+      "offset": 2072,
       "length": 5,
       "value": "false"
     },
@@ -24064,16 +25255,9 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraController+Autoguidance.swift",
       "kind": "FloatLiteral",
-      "offset": 207,
+      "offset": 309,
       "length": 3,
       "value": "8.0"
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraController+Autoguidance.swift",
-      "kind": "FloatLiteral",
-      "offset": 261,
-      "length": 4,
-      "value": "16.0"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
@@ -24099,49 +25283,49 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2634,
+      "offset": 2683,
       "length": 3,
       "value": "260"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
       "kind": "IntegerLiteral",
-      "offset": 2683,
+      "offset": 2732,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
       "kind": "StringLiteral",
-      "offset": 5303,
+      "offset": 5352,
       "length": 7,
       "value": "\"Hello\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
       "kind": "StringLiteral",
-      "offset": 5364,
+      "offset": 5413,
       "length": 14,
       "value": "\"Hello world!\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5458,
+      "offset": 5507,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
       "kind": "StringLiteral",
-      "offset": 5470,
+      "offset": 5519,
       "length": 85,
       "value": "\"Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet.\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/OndatoToolTipView.swift",
       "kind": "FloatLiteral",
-      "offset": 5597,
+      "offset": 5646,
       "length": 4,
       "value": "16.0"
     },
@@ -24442,56 +25626,56 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraView.swift",
       "kind": "IntegerLiteral",
-      "offset": 391,
+      "offset": 402,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraView.swift",
       "kind": "IntegerLiteral",
-      "offset": 448,
+      "offset": 459,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraView.swift",
       "kind": "BooleanLiteral",
-      "offset": 729,
+      "offset": 740,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraView.swift",
       "kind": "BooleanLiteral",
-      "offset": 889,
+      "offset": 900,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1071,
+      "offset": 1082,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1265,
+      "offset": 1276,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/Camera\/OndatoCameraView.swift",
       "kind": "BooleanLiteral",
-      "offset": 1387,
+      "offset": 1398,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/DocumentCaptureCoordinator.swift",
       "kind": "BooleanLiteral",
-      "offset": 1224,
+      "offset": 1295,
       "length": 5,
       "value": "false"
     },
@@ -24587,9 +25771,30 @@
       "value": "\"isEnabled\""
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Guide\/GuidePageItemViewController\/Models\/GuidePopupItemData.swift",
+      "kind": "StringLiteral",
+      "offset": 172,
+      "length": 30,
+      "value": "\"animation_passport-nfc-cover\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Guide\/GuidePageItemViewController\/Models\/GuidePopupItemData.swift",
+      "kind": "StringLiteral",
+      "offset": 230,
+      "length": 34,
+      "value": "\"animation_passport-nfc-back-page\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Guide\/GuidePageItemViewController\/Models\/GuidePopupItemData.swift",
+      "kind": "StringLiteral",
+      "offset": 292,
+      "length": 34,
+      "value": "\"animation_passport-nfc-main-page\""
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Result\/ResultScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 4887,
+      "offset": 4892,
       "length": 4,
       "value": "true"
     },
@@ -24657,6 +25862,384 @@
       "value": "[]"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "Array",
+      "offset": 4131,
+      "length": 18,
+      "value": "[\"LT\", \"LV\", \"EE\"]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "Array",
+      "offset": 4196,
+      "length": 12,
+      "value": "[\"LT\", \"EE\"]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 4879,
+      "length": 22,
+      "value": "\"OneTimePasswordEmail\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 4924,
+      "length": 20,
+      "value": "\"OneTimePasswordSms\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 4968,
+      "length": 9,
+      "value": "\"SmartId\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 5002,
+      "length": 10,
+      "value": "\"MobileId\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 5040,
+      "length": 13,
+      "value": "\"Alternative\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 8489,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 8526,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8993,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8997,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 9043,
+      "length": 96,
+      "value": "\"^[a-zA-Z0-9+._%\\-]{1,256}@[a-zA-Z0-9][a-zA-Z0-9\\-]{0,64}(\\.[a-zA-Z0-9][a-zA-Z0-9\\-]{0,25})+$\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 10557,
+      "length": 7,
+      "value": "\"en-GB\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "Array",
+      "offset": 10605,
+      "length": 72,
+      "value": "[\"et-EE\", \"en-GB\", \"da-DK\", \"lt-LT\", \"ru-RU\", \"zh-CN\", \"th-TH\", \"ko-KR\"]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "Array",
+      "offset": 10721,
+      "length": 36,
+      "value": "[\"et-EE\", \"en-GB\", \"lt-LT\", \"ru-RU\"]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "Array",
+      "offset": 11158,
+      "length": 399,
+      "value": "[\"AK\", \"AL\", \"AR\", \"AZ\", \"CA\", \"CO\", \"CT\", \"DC\", \"DE\", \"FL\", \"GA\", \"HI\", \"IA\", \"ID\", \"IL\", \"IN\", \"KS\", \"KY\", \"LA\", \"MA\", \"MD\", \"ME\", \"MI\", \"MN\", \"MO\", \"MS\", \"MT\", \"NC\", \"ND\", \"NE\", \"NH\", \"NJ\", \"NM\", \"NV\", \"NY\", \"OH\", \"OK\", \"OR\", \"PA\", \"RI\", \"SC\", \"SD\", \"TN\", \"TX\", \"UT\", \"VA\", \"VT\", \"WA\", \"WI\", \"WV\", \"WY\"]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "Dictionary",
+      "offset": 11806,
+      "length": 42,
+      "value": "[(\"LT\", \"+370\"), (\"LV\", \"+371\"), (\"EE\", \"+372\")]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 11929,
+      "length": 6,
+      "value": "\"+370\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11937,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11941,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 11944,
+      "length": 6,
+      "value": "\"+371\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11952,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11956,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 11959,
+      "length": 6,
+      "value": "\"+372\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11967,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11971,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "Dictionary",
+      "offset": 12017,
+      "length": 13,
+      "value": "[(\"+370\", \"8\")]"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12084,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "IntegerLiteral",
+      "offset": 12088,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14001,
+      "length": 33,
+      "value": "\"SmartIdAuthenticationCreateFail\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14080,
+      "length": 31,
+      "value": "\"SmartIdAuthenticationNotFound\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14151,
+      "length": 25,
+      "value": "\"InteractionNotSupported\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14204,
+      "length": 13,
+      "value": "\"UserRefused\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14242,
+      "length": 10,
+      "value": "\"Unusable\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14394,
+      "length": 9,
+      "value": "\"WrongVc\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14474,
+      "length": 34,
+      "value": "\"MobileIdAuthenticationCreateFail\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14555,
+      "length": 32,
+      "value": "\"MobileIdAuthenticationNotFound\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14616,
+      "length": 14,
+      "value": "\"NotMidClient\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14668,
+      "length": 23,
+      "value": "\"SignatureHashMismatch\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14716,
+      "length": 10,
+      "value": "\"SimError\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14756,
+      "length": 15,
+      "value": "\"DeliveryError\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14799,
+      "length": 13,
+      "value": "\"PhoneAbsent\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14842,
+      "length": 15,
+      "value": "\"UserCancelled\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14900,
+      "length": 9,
+      "value": "\"Timeout\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14933,
+      "length": 9,
+      "value": "\"Unknown\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 14979,
+      "length": 22,
+      "value": "\"AssuranceLevelNotMet\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 15043,
+      "length": 27,
+      "value": "\"SignerBirthDateIsRequired\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 15105,
+      "length": 20,
+      "value": "\"MaxAttemptsReached\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/AuthSignature\/AuthSignature.swift",
+      "kind": "StringLiteral",
+      "offset": 15560,
+      "length": 7,
+      "value": "\"Apple\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/AuthSignatureCoordinator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 611,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/AuthSignatureCoordinator.swift",
+      "kind": "StringLiteral",
+      "offset": 1102,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/AuthSignatureCoordinator.swift",
+      "kind": "StringLiteral",
+      "offset": 1113,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/AuthSignatureCoordinator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1645,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Coordinators\/AuthSignatureCoordinator.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1694,
+      "length": 1,
+      "value": "3"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
       "offset": 208,
@@ -24715,77 +26298,77 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 857,
-      "length": 51,
-      "value": "\"\/v2\/kyc-identifications\/%@\/face-tec-enrollment-3d\""
+      "offset": 843,
+      "length": 44,
+      "value": "\"\/v2\/kyc-identifications\/%@\/active-liveness\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 944,
+      "offset": 923,
       "length": 32,
       "value": "\"\/v1\/kyc-identifications\/%@\/nfc\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 1007,
+      "offset": 986,
       "length": 37,
       "value": "\"\/v1\/kyc-identifications\/%@\/resubmit\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 1082,
+      "offset": 1061,
       "length": 53,
       "value": "\"\/v1\/kyc-identifications\/%@\/session-screen-recording\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 1176,
+      "offset": 1153,
       "length": 42,
-      "value": "\"\/v1\/face-authentications\/%@\/authenticate\""
+      "value": "\"\/v3\/face-authentications\/%@\/authenticate\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 1255,
+      "offset": 1232,
       "length": 9,
       "value": "\"\/v1\/mrz\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 6655,
+      "offset": 6632,
       "length": 15,
       "value": "\"Authorization\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 7185,
+      "offset": 7162,
       "length": 27,
       "value": "\"LivenessAgeThresholdValid\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 7229,
+      "offset": 7206,
       "length": 9,
       "value": "\"Success\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 7304,
+      "offset": 7281,
       "length": 7,
       "value": "\"Error\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/KYCIdentifications\/KYCIndetificationsService.swift",
       "kind": "StringLiteral",
-      "offset": 7322,
+      "offset": 7299,
       "length": 16,
       "value": "\"Request failed\""
     },
@@ -24855,7 +26438,7 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/Services\/KYCService.swift",
       "kind": "IntegerLiteral",
-      "offset": 8623,
+      "offset": 8766,
       "length": 1,
       "value": "0"
     },
@@ -25042,6 +26625,76 @@
       "value": "5.0"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 279,
+      "length": 68,
+      "value": "\"\/v1\/identity-verification\/idv-setup\/authentication-signature-setup\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 380,
+      "length": 72,
+      "value": "\"\/v1\/identity-verification\/idv-setup\/authentication-signature-providers\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 583,
+      "length": 40,
+      "value": "\"\/v1\/authentication-signatures\/%@\/email\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 719,
+      "length": 47,
+      "value": "\"\/v1\/authentication-signatures\/%@\/email\/resend\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 913,
+      "length": 51,
+      "value": "\"\/v1\/authentication-signatures\/%@\/email\/retry-date\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 1088,
+      "length": 39,
+      "value": "\"\/v1\/authentication-signatures\/%@\/skip\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 1337,
+      "length": 43,
+      "value": "\"\/v1\/authentication-signatures\/%@\/smart-id\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 1591,
+      "length": 44,
+      "value": "\"\/v1\/authentication-signatures\/%@\/mobile-id\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 1806,
+      "length": 43,
+      "value": "\"\/v1\/authentication-signatures\/%@\/external\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/AuthenticationSignatures\/AuthenticationSignaturesService.swift",
+      "kind": "StringLiteral",
+      "offset": 1948,
+      "length": 50,
+      "value": "\"\/v1\/authentication-signatures\/%@\/external\/cancel\""
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/Configuration\/UIConfiguration\/Brand\/UIConfiguration+Colors.swift",
       "kind": "StringLiteral",
       "offset": 672,
@@ -25191,37 +26844,51 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 895,
+      "offset": 879,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 944,
+      "offset": 928,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 993,
+      "offset": 977,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1031,
+      "offset": 1159,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1069,
+      "offset": 1197,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2776,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/GDPR\/OndatoGDPRViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2813,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
@@ -25268,72 +26935,86 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 1443,
+      "offset": 1440,
       "length": 14,
       "value": "\"consentedUtc\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 1523,
+      "offset": 1520,
       "length": 13,
       "value": "\"isConsented\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 2296,
+      "offset": 2419,
       "length": 19,
       "value": "\"kycIdentification\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 2347,
+      "offset": 2470,
       "length": 9,
       "value": "\"consent\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 2389,
+      "offset": 2512,
       "length": 20,
       "value": "\"faceAuthentication\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 3448,
+      "offset": 2580,
+      "length": 25,
+      "value": "\"authenticationSignature\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
+      "kind": "StringLiteral",
+      "offset": 3698,
       "length": 10,
       "value": "\"stepType\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 4302,
+      "offset": 4552,
       "length": 19,
       "value": "\"KycIdentification\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 4346,
+      "offset": 4596,
       "length": 9,
       "value": "\"Consent\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 4384,
+      "offset": 4634,
       "length": 14,
       "value": "\"Registration\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
       "kind": "StringLiteral",
-      "offset": 4433,
+      "offset": 4683,
       "length": 20,
       "value": "\"FaceAuthentication\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/IDV\/IDVIdentification.swift",
+      "kind": "StringLiteral",
+      "offset": 4743,
+      "length": 25,
+      "value": "\"AuthenticationSignature\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ReviewScreen\/OndatoReviewViewModel.swift",
@@ -25595,32 +27276,18 @@
       "value": "\"ondato.flowInterruptedNotification\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Interactors\/Liveness\/UploadActiveLivenessCheckDocumentsInteractorProtocol.swift",
-      "kind": "StringLiteral",
-      "offset": 556,
-      "length": 20,
-      "value": "\"MaxAttemptsReached\""
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Interactors\/Liveness\/UploadActiveLivenessCheckDocumentsInteractorProtocol.swift",
-      "kind": "StringLiteral",
-      "offset": 604,
-      "length": 21,
-      "value": "\"LivenessCheckFailed\""
-    },
-    {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Interactors\/Liveness\/UploadActiveLivenessCheckDocumentsInteractorProtocol.swift",
-      "kind": "StringLiteral",
-      "offset": 649,
-      "length": 9,
-      "value": "\"Success\""
-    },
-    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ReviewScreen\/OndatoReviewView.swift",
       "kind": "StringLiteral",
-      "offset": 4789,
+      "offset": 4679,
       "length": 11,
       "value": "\"error_man\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Main\/OndatoViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1290,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ChooseDocument\/Views\/OndatoDocumentRow.swift",
@@ -25646,14 +27313,14 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ChooseDocument\/Views\/OndatoDocumentRow.swift",
       "kind": "IntegerLiteral",
-      "offset": 3185,
+      "offset": 3144,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/ChooseDocument\/Views\/OndatoDocumentRow.swift",
       "kind": "IntegerLiteral",
-      "offset": 3689,
+      "offset": 3648,
       "length": 2,
       "value": "20"
     },
@@ -25719,6 +27386,34 @@
       "offset": 263,
       "length": 1,
       "value": "1"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/DisclaimerSectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 985,
+      "length": 46,
+      "value": "\"The quick brown fox jumps over the lazy dog \""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/DisclaimerSectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 1051,
+      "length": 7,
+      "value": "\"help \""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/DisclaimerSectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 1078,
+      "length": 148,
+      "value": "\"Allowing properties to be initialized using self or other instance methods\/properties that aren't available during the standard initializer phase.\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/SwiftUI\/DisclaimerSectionView.swift",
+      "kind": "StringLiteral",
+      "offset": 1266,
+      "length": 12,
+      "value": "\"Disclaimer\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Utilities\/Extensions\/UIDevice.swift",
@@ -25791,6 +27486,41 @@
       "value": "0"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/OTP\/AuthSignatureOTPViewModel.swift",
+      "kind": "StringLiteral",
+      "offset": 434,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/OTP\/AuthSignatureOTPViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 596,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/OTP\/AuthSignatureOTPViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1431,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/OTP\/AuthSignatureOTPViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1465,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/OTP\/AuthSignatureOTPViewModel.swift",
+      "kind": "FloatLiteral",
+      "offset": 1507,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Utilities\/Extensions\/UILabel+Observer.swift",
       "kind": "IntegerLiteral",
       "offset": 251,
@@ -25814,7 +27544,7 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/NFCScanner\/NFCScannerViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 730,
+      "offset": 769,
       "length": 4,
       "value": "true"
     },
@@ -26129,37 +27859,65 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/OndatoFlowDelegate.swift",
       "kind": "Array",
-      "offset": 2710,
+      "offset": 2820,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/OndatoFlowDelegate.swift",
       "kind": "BooleanLiteral",
-      "offset": 2750,
+      "offset": 2860,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Tutorial\/TutorialView.swift",
       "kind": "BooleanLiteral",
-      "offset": 6484,
+      "offset": 5780,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Tutorial\/TutorialView.swift",
       "kind": "BooleanLiteral",
-      "offset": 6520,
+      "offset": 5816,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/Tutorial\/TutorialView.swift",
       "kind": "BooleanLiteral",
-      "offset": 10945,
+      "offset": 10241,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/OTP\/AuthSignatureOTPView.swift",
+      "kind": "StringLiteral",
+      "offset": 3762,
+      "length": 20,
+      "value": "\"fullname@email.com\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureControlCodeView.swift",
+      "kind": "StringLiteral",
+      "offset": 2436,
+      "length": 6,
+      "value": "\"8027\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureControlCodeViewModel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 869,
+      "length": 3,
+      "value": "120"
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/Result\/AuthSignatureFailureView.swift",
+      "kind": "StringLiteral",
+      "offset": 1930,
+      "length": 19,
+      "value": "\"Too many attempts\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/Views\/OndatoSelectLanguageView.swift",
@@ -26295,6 +28053,223 @@
       "value": "32"
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 219,
+      "length": 22,
+      "value": "\"SignCreation.Heading\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 296,
+      "length": 26,
+      "value": "\"SignCreation.Description\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 363,
+      "length": 33,
+      "value": "\"SignCreation.CountryOfResidence\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 435,
+      "length": 28,
+      "value": "\"CompanyDetails.State.Label\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 508,
+      "length": 34,
+      "value": "\"CompanyDetails.State.Placeholder\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 583,
+      "length": 21,
+      "value": "\"SignCreation.Method\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 650,
+      "length": 27,
+      "value": "\"SignCreation.PersonalCode\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 716,
+      "length": 20,
+      "value": "\"SignCreation.Email\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 779,
+      "length": 21,
+      "value": "\"App.Button.Continue\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 841,
+      "length": 23,
+      "value": "\"Action.Loading.Header\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 911,
+      "length": 31,
+      "value": "\"ResultsWaiting.Details.Header\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1012,
+      "length": 21,
+      "value": "\"Errors.InvalidEmail\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1080,
+      "length": 27,
+      "value": "\"Errors.InvalidPhoneNumber\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1497,
+      "length": 40,
+      "value": "\"VerifySmsOrEmailAuth.Email.HeaderEmail\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1579,
+      "length": 45,
+      "value": "\"VerifySmsOrEmailAuth.Email.DescriptionEmail\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1667,
+      "length": 41,
+      "value": "\"VerifySmsOrEmailAuth.Errors.InvalidCode\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1746,
+      "length": 33,
+      "value": "\"VerifySmsOrEmailAuth.Reset.Text\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1831,
+      "length": 35,
+      "value": "\"VerifySmsOrEmailAuth.Reset.Action\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 1906,
+      "length": 39,
+      "value": "\"VerifySmsOrEmailAuth.Email.BackButton\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2160,
+      "length": 42,
+      "value": "\"VerifySmsOrEmailAuthSuccess.Email.Header\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2250,
+      "length": 47,
+      "value": "\"VerifySmsOrEmailAuthSuccess.Email.Description\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2404,
+      "length": 23,
+      "value": "\"Result.Success.Header\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2483,
+      "length": 28,
+      "value": "\"Modals.Success.Description\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2587,
+      "length": 26,
+      "value": "\"SignCreation.CountryCode\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2658,
+      "length": 26,
+      "value": "\"SignCreation.PhoneNumber\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2729,
+      "length": 28,
+      "value": "\"SignValidation.ControlCode\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 2790,
+      "length": 17,
+      "value": "\"App.Button.Back\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 3462,
+      "length": 32,
+      "value": "\"Result.Failure.Action.TryAgain\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 4811,
+      "length": 24,
+      "value": "\"{{dynamicTranslation}}\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 4867,
+      "length": 16,
+      "value": "\"Errors.General\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/PresentationLayer\/UI\/ViewControllers\/AuthSignature\/AuthSignatureTexts.swift",
+      "kind": "StringLiteral",
+      "offset": 5250,
+      "length": 29,
+      "value": "\"SignCreation.Methods.Ondato\""
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Public\/Document\/OndatoNFCCaptureType.swift",
       "kind": "StringLiteral",
       "offset": 183,
@@ -26381,35 +28356,35 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/Configuration\/OndatoServiceConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 988,
+      "offset": 1109,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/Configuration\/OndatoServiceConfiguration.swift",
       "kind": "IntegerLiteral",
-      "offset": 1052,
+      "offset": 1290,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/Configuration\/OndatoServiceConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 1115,
+      "offset": 1353,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/Configuration\/OndatoServiceConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 1178,
+      "offset": 1416,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Models\/Configuration\/OndatoServiceConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 1381,
+      "offset": 1619,
       "length": 5,
       "value": "false"
     },
@@ -26463,6 +28438,20 @@
       "value": "\"\/v1\/identity-verification\/idv-setup\/face-authentication-setup\""
     },
     {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/IDVerifications\/IdVerificationsService.swift",
+      "kind": "StringLiteral",
+      "offset": 837,
+      "length": 38,
+      "value": "\"\/v1\/identity-verifications\/%@\/status\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Services\/IDVerifications\/IdVerificationsService.swift",
+      "kind": "StringLiteral",
+      "offset": 905,
+      "length": 38,
+      "value": "\"\/v1\/identity-verifications\/%@\/extend\""
+    },
+    {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DomainLayer\/Utilities\/Extensions\/UIFont.swift",
       "kind": "StringLiteral",
       "offset": 117,
@@ -26479,14 +28468,14 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Network\/NetworkManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 299,
+      "offset": 357,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/SDK\/Sources\/DataLayer\/API\/Network\/NetworkManager.swift",
       "kind": "IntegerLiteral",
-      "offset": 345,
+      "offset": 403,
       "length": 1,
       "value": "5"
     },
@@ -26689,261 +28678,296 @@
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1246,
+      "offset": 1239,
+      "length": 7,
+      "value": "\"email\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1373,
       "length": 11,
       "value": "\"error_man\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1399,
+      "offset": 1510,
+      "length": 10,
+      "value": "\"mobileId\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1662,
       "length": 19,
       "value": "\"ondato-arrow-left\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1575,
+      "offset": 1838,
       "length": 27,
       "value": "\"ondato-arrow-right-circle\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1737,
+      "offset": 2000,
       "length": 15,
       "value": "\"ondato-camera\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1928,
+      "offset": 2191,
       "length": 37,
       "value": "\"ondato-capture-icon-driving-licence\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2141,
+      "offset": 2404,
       "length": 37,
       "value": "\"ondato-choose-document-compliance-1\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2360,
+      "offset": 2623,
       "length": 40,
       "value": "\"ondato-choose-document-driving-license\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2578,
+      "offset": 2841,
       "length": 38,
       "value": "\"ondato-choose-document-identity-card\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2802,
+      "offset": 3065,
       "length": 42,
       "value": "\"ondato-choose-document-internal-passport\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3013,
+      "offset": 3276,
       "length": 33,
       "value": "\"ondato-choose-document-passport\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3230,
+      "offset": 3493,
       "length": 41,
       "value": "\"ondato-choose-document-residence-permit\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3462,
+      "offset": 3725,
       "length": 45,
       "value": "\"ondato-choose-document-social-identity-card\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3647,
+      "offset": 3910,
       "length": 18,
       "value": "\"ondato-file-icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3819,
+      "offset": 4082,
       "length": 25,
       "value": "\"ondato-tutorial-warning\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3999,
+      "offset": 4262,
       "length": 26,
       "value": "\"ondato_arrow_left_orange\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4182,
+      "offset": 4445,
       "length": 27,
       "value": "\"ondato_arrow_right_orange\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4357,
+      "offset": 4620,
       "length": 22,
       "value": "\"ondato_chevron_right\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4557,
+      "offset": 4820,
       "length": 38,
       "value": "\"ondato_document_guidelines_bad_focus\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4779,
+      "offset": 5042,
       "length": 41,
       "value": "\"ondato_document_guidelines_bad_lighting\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5010,
+      "offset": 5273,
       "length": 44,
       "value": "\"ondato_document_guidelines_correct_example\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5253,
+      "offset": 5516,
       "length": 49,
       "value": "\"ondato_document_guidelines_document_from_screen\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5492,
+      "offset": 5755,
       "length": 44,
       "value": "\"ondato_document_guidelines_finger_blocking\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5717,
+      "offset": 5980,
       "length": 39,
       "value": "\"ondato_document_guidelines_reflection\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5904,
+      "offset": 6167,
       "length": 22,
       "value": "\"ondato_document_icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6068,
+      "offset": 6331,
       "length": 19,
       "value": "\"ondato_error-icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6279,
+      "offset": 6542,
       "length": 45,
       "value": "\"ondato_face_capture_guidelines_backlighting\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6521,
+      "offset": 6784,
       "length": 48,
       "value": "\"ondato_face_capture_guidelines_correct_example\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6762,
+      "offset": 7025,
       "length": 46,
       "value": "\"ondato_face_capture_guidelines_even_lighting\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7007,
+      "offset": 7270,
       "length": 49,
       "value": "\"ondato_face_capture_guidelines_face_accessories\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7259,
+      "offset": 7522,
       "length": 51,
       "value": "\"ondato_face_capture_guidelines_neutral_expression\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7497,
+      "offset": 7760,
       "length": 43,
       "value": "\"ondato_face_capture_guidelines_stay_still\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7671,
+      "offset": 7934,
       "length": 13,
       "value": "\"ondato_logo\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7828,
+      "offset": 8091,
       "length": 20,
       "value": "\"ondato_no_internet\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7994,
+      "offset": 8257,
       "length": 21,
       "value": "\"ondato_poa_document\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8161,
+      "offset": 8424,
       "length": 21,
       "value": "\"ondato_success-icon\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8311,
+      "offset": 8593,
+      "length": 21,
+      "value": "\"photoIdentification\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 8743,
       "length": 12,
       "value": "\"prepare_ID\""
     },
     {
       "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8464,
+      "offset": 8896,
       "length": 18,
       "value": "\"prepare_passport\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 9038,
+      "length": 9,
+      "value": "\"smartId\""
+    },
+    {
+      "filePath": "\/Users\/vilmantas.basinovas\/Library\/Developer\/Xcode\/DerivedData\/OndatoSDK-etqcdtvyldnbalgdfikigpsxqavn\/Build\/Intermediates.noindex\/ArchiveIntermediates\/OndatoSDK\/IntermediateBuildFilesPath\/OndatoSDK.build\/Release-iphoneos\/OndatoSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 9163,
+      "length": 5,
+      "value": "\"sms\""
     }
   ]
 }
