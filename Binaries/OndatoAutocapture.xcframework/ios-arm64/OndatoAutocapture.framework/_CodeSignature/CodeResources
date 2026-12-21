@@ -6,7 +6,7 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		rsqT2Nv1FP6mjr1Wgi7WcMhcC9E=
+		QxfAzu81uDsgTfGRm70hovKshsc=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
@@ -14,23 +14,23 @@
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		/r6t01PYhaDIBpziKhwcrc7J4EQ=
+		PaO0horeA6yO4ALWLZPTyFTkZ3U=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		eqxl/kEfVYPzEFNCC/fJVfRiizU=
+		jQ2GNGAvGsaKC9coXxXkpBr8aT8=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		/r6t01PYhaDIBpziKhwcrc7J4EQ=
+		PaO0horeA6yO4ALWLZPTyFTkZ3U=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		cr5tMGwRUwMqNq3bZSUSypg+JC8=
+		TDmqfTPXvA1Y1WZQb+tYhkqOnIU=
 		</data>
 		<key>encryptedModel.bin</key>
 		<data>
-		ZXkoFtihMygOf/KEVwmOhrzfbWg=
+		p7ucAsjpmuf649Bwttl6h+pdpO8=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -46,35 +46,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rYW3p/XHAgjnIe7Za8zEm0hGDiXE8d0NOZb0zhrGiwE=
+			nIcMsvPjHf2HgA4WoNA4JbqFb6BFCRmFWOMxI1XbEhA=
 			</data>
 		</dict>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZD/D3N9Vx2uNGaLztS6Xhh0Jc/PG6ts5DS2E64XTAOA=
+			n0q/6C8svR2EFPmzttUdqAoGIaCOcy+1Y45M2UcLQcA=
 			</data>
 		</dict>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rYW3p/XHAgjnIe7Za8zEm0hGDiXE8d0NOZb0zhrGiwE=
+			nIcMsvPjHf2HgA4WoNA4JbqFb6BFCRmFWOMxI1XbEhA=
 			</data>
 		</dict>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			dwqRd0Y5JxEfudy2I2seO3oaz3+1unsv6uvU5JIq5jQ=
+			RqhyP7N8FDra+wQMz0O1DLMs1X+wlS4iCInGKYJG4sA=
 			</data>
 		</dict>
 		<key>encryptedModel.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Lrtgx8j4vaz/ZM2EpMI3ZdD2To7Bn9Zj0WOk2ppYEds=
+			PZ6GfdnBv9607Pabmvcn81NWFqtOszDaZ0rw8ZSFjSY=
 			</data>
 		</dict>
 	</dict>

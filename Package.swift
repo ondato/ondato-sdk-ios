@@ -11,6 +11,10 @@ let package = Package(
     products: [
         .library(name: "OndatoSDK",
                  targets: [
+                    "OndatoSDKDependencies", "OndatoAutocapture"
+                 ]),
+        .library(name: "OndatoSDKCore",
+                 targets: [
                     "OndatoSDKDependencies"
                  ]),
         .library(name: "OndatoNFC",

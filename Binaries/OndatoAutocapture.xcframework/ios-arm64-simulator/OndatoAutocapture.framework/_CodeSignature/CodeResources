@@ -6,7 +6,7 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		UIX8uEm8I/9uys85L3lKDiR65EU=
+		kycq7+dd/YdonPjaykKQZXwMMl8=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -14,23 +14,23 @@
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		p0vIy7DML6V74sqFS7oz5ZGZCaw=
+		o8vyHltqeB1L5DUH5BkNZJFeepY=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		j4NSKNJuskdd9guAQ1M6MiqNMAw=
+		Td6cbzgBYr4fcnFNkM56wDD8pxM=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		p0vIy7DML6V74sqFS7oz5ZGZCaw=
+		o8vyHltqeB1L5DUH5BkNZJFeepY=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		zUMPhMm16TiDoBaAT+oJucoGllc=
+		cXL5lHrLFZtXZ08GniGE9zWp4AQ=
 		</data>
 		<key>encryptedModel.bin</key>
 		<data>
-		ZXkoFtihMygOf/KEVwmOhrzfbWg=
+		p7ucAsjpmuf649Bwttl6h+pdpO8=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -46,35 +46,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+4xBqh3+76fQrAUtVi9m4iiQR4hirEYv4iUows8x10s=
+			Mm/RASRcMVHnZOhybFCIAQiFT+nv5CLGK0ejqg9Qq7U=
 			</data>
 		</dict>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			aBU/+uBqCdZLY79b3AApducv+wAIO++aYS8CqTYI058=
+			CzM0amMr3vOQj/2qXWvExFQk8Xnr6G80hPwxidLszok=
 			</data>
 		</dict>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			+4xBqh3+76fQrAUtVi9m4iiQR4hirEYv4iUows8x10s=
+			Mm/RASRcMVHnZOhybFCIAQiFT+nv5CLGK0ejqg9Qq7U=
 			</data>
 		</dict>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			O8VYg6aKCbPiYHMQcHb/Cn0YZ83FyJyQv7+VBEjr0LM=
+			cZgsSfmJi91rw1YKmMTGfrLegGqrSUCxivBxUdrkIEA=
 			</data>
 		</dict>
 		<key>encryptedModel.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Lrtgx8j4vaz/ZM2EpMI3ZdD2To7Bn9Zj0WOk2ppYEds=
+			PZ6GfdnBv9607Pabmvcn81NWFqtOszDaZ0rw8ZSFjSY=
 			</data>
 		</dict>
 	</dict>

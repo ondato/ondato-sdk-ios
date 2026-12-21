@@ -6,19 +6,19 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		DsIJAS3j7MJYo8R6l6m03JJCByY=
+		uelYbsiFAb3sSPTApjrrfVow2kU=
 		</data>
 		<key>GuidePageItemViewController.nib</key>
 		<data>
-		2N4NFjknvyqu6O7DFrH0E/x8NmY=
+		RT959D83THXmLNsy1Oaidlu4LYQ=
 		</data>
 		<key>GuidePopupViewController.nib</key>
 		<data>
-		S8ZIh9OG0hT1CzxIgD+HpQHp8Vs=
+		w10RMwwwNsaYi+qcP9rx4mNkYuM=
 		</data>
 		<key>Headers/OndatoSDK-Swift.h</key>
 		<data>
-		LvKb0Fp3bDecYAdDX4bWCGkmyEs=
+		fcKYHkwPunFF1TIvdZ5HxdG1tD4=
 		</data>
 		<key>Headers/OndatoSDK.h</key>
 		<data>
@@ -26,11 +26,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		oqcIlknLlK5v/cZslzr6cuT8iqk=
+		KwjXqqJw76hX2SZ5lV8esixs7fs=
 		</data>
 		<key>InterruptedViewController.nib</key>
 		<data>
-		GKxl8i8S0T0ak5w2kUo7SNqPk9I=
+		P/EszVzJPBV7ZNavcS9T6/zWAuE=
 		</data>
 		<key>LogsTableViewCell.nib</key>
 		<data>
@@ -42,23 +42,23 @@
 		</data>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		c637VJCQWwvP4uKJB7B20XZUNzo=
+		lv+Vkx4d40t1jnmCa2ToWcSgWUc=
 		</data>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		4LfvLMCTr1qDMx4kYG4b5NPpYcY=
+		zxIJAFQ0e/eDAmAWBqAlEazW2jc=
 		</data>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		SAyAwuAxrAJLrP4UkqXiq3hPbio=
+		sWRSuEnuV0ji6mLuV1YevJ7lMb0=
 		</data>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		fcOdZn0XhAiAgufjp2mAMePfO5Q=
+		M/SKiivaxBdJ//WHiY4vWooI0IE=
 		</data>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		sLm80js8Ni7dBdEkIdXR+xroeYA=
+		/uETnjoUfyPUVVnnulDsTMPLlgE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -66,11 +66,7 @@
 		</data>
 		<key>NFCScannerViewController.nib</key>
 		<data>
-		xyc+CxtTKBRQhYaEoZeS/0JG2dI=
-		</data>
-		<key>Ondato-UIConfiguration.json</key>
-		<data>
-		l/318ey+OawRkQI6rkt/5P1o4oc=
+		0TdyjN5tbjI/7+7lOnhdo4wdwTY=
 		</data>
 		<key>OndatoLoadingViewController.nib</key>
 		<data>
@@ -86,7 +82,7 @@
 		</data>
 		<key>PersonalCodeCaptureViewController.nib</key>
 		<data>
-		/5pA3susauWQC6kWd+4MWC/7gFM=
+		B0R9dDE3pQfzqkfpvqdFsHYJprA=
 		</data>
 		<key>ResultScreen.nib</key>
 		<data>
@@ -148,6 +144,10 @@
 		<data>
 		MF44D3Xu/BdKnKIwiA9oGoqbC+k=
 		</data>
+		<key>animation_session-expiration.json</key>
+		<data>
+		AW7d+6bXg+xTva072T3UgwYOUrg=
+		</data>
 		<key>animation_waiting-page.json</key>
 		<data>
 		aAgRLdFYT6/DviuvdCDfi0bJF/c=
@@ -202,127 +202,127 @@
 		</data>
 		<key>ondato_bg-BG.strings</key>
 		<data>
-		8dt+E9KUrfj8hWSEN7nXdcB5RW4=
+		jwLFphrpCLUBU3pkyYpuhbWALRk=
 		</data>
 		<key>ondato_ca-ES.strings</key>
 		<data>
-		LOMfr5em1lptVWwKJNzvyAhx5Vw=
+		0svsDSA9JBNl1UDuCjjuVMYE9po=
 		</data>
 		<key>ondato_cs-CZ.strings</key>
 		<data>
-		1Lfh1ELfy6jjRWjLTEboripmKQY=
+		k9qtZhzQWmrgBVWgkvil0w0B7nY=
 		</data>
 		<key>ondato_da-DK.strings</key>
 		<data>
-		wxHW6GI/1DYhejGTStDKBa2hXEQ=
+		wrbdjYpXkdIAVDRj2gp6tvqgPNg=
 		</data>
 		<key>ondato_de-DE.strings</key>
 		<data>
-		YOE/93gUgcjwqK5t398wJd6CSeE=
+		laLwkyqbC4/Y8ldHOVgEXxyGpWk=
 		</data>
 		<key>ondato_el-GR.strings</key>
 		<data>
-		w5FSHuQvqYyuYwrQXYIYcnFArcw=
+		oOxw1N8Z15gcF0P+rXSJKwql9rQ=
 		</data>
 		<key>ondato_en-GB.strings</key>
 		<data>
-		uG4FcBP0qFNizAIeC0/LYEBgTfc=
+		EH50jQl55FmAh2NoBHnSr5xzKVQ=
 		</data>
 		<key>ondato_es-ES.strings</key>
 		<data>
-		9dw9icp56w5YkzjMr2NyHsN9wKM=
+		eFL5Jdhv0+X5qfLGlTF/wwV8Agc=
 		</data>
 		<key>ondato_et-EE.strings</key>
 		<data>
-		dHbUehburUDBxPj29SthT7jMqGI=
+		yQkvPEFXSHF2cJ7kmR/E2eIMMgU=
 		</data>
 		<key>ondato_fi-FI.strings</key>
 		<data>
-		K6zDfQTYxA1MCn6HiAu2BRwcPL8=
+		OZ8xZHo3kuNGRe1NZLHT8KW+lYE=
 		</data>
 		<key>ondato_fr-FR.strings</key>
 		<data>
-		oaUvg4/phd3YRkNUiB+qQa5nm4M=
+		EmG0PlqvVk2AOd2svlHajcJEFoc=
 		</data>
 		<key>ondato_hr-HR.strings</key>
 		<data>
-		c4x6k61VbBlPjXUtBxtlG0LfC/w=
+		N68WqvURq6kAkmvLsqy7N1OK34Y=
 		</data>
 		<key>ondato_hu-HU.strings</key>
 		<data>
-		cdikzDB01eEwZ2gpqbKOt9gxinM=
+		HZOWc6gwG3RdUEHm7dJze1cKgCo=
 		</data>
 		<key>ondato_it-IT.strings</key>
 		<data>
-		EZZ+QbUiPJT7qwa93E1qjytRIS4=
+		SG2He60iKxGjktJ+Mz+sl1ud4K8=
 		</data>
 		<key>ondato_ko-KR.strings</key>
 		<data>
-		Guct3fcY6ujsjC+L2ZG4Nl4e9VQ=
+		5OeNrin6+4Nbnae+wIMji198M1U=
 		</data>
 		<key>ondato_lt-LT.strings</key>
 		<data>
-		Fex2Wh8k0eRqf+TsvB2we9Zcjoc=
+		sugkERPT6nP44PoYoXskh+ETqpM=
 		</data>
 		<key>ondato_lv-LV.strings</key>
 		<data>
-		XYV7kuAw0Fdfrym8+4MyT1u4J8w=
+		77ZE0rR6mYalPLI4iZ1a2toLUwQ=
 		</data>
 		<key>ondato_nl-NL.strings</key>
 		<data>
-		hsBc+b3pfkyyzVjf+3x/9ulq+ck=
+		9o0+58WRf6gXXtsfu/oNj4rX0U4=
 		</data>
 		<key>ondato_pl-PL.strings</key>
 		<data>
-		WaZDDWIwpD45BDpnV9qsCFOtwac=
+		s4xFX9ojAZVHUKsevmcEKNaq4Qw=
 		</data>
 		<key>ondato_pt-BR.strings</key>
 		<data>
-		LG+x0ljEF1nWxFa5VpDuVhauAoc=
+		AUIGR+JL+erd/nFGuYMijZIa+x8=
 		</data>
 		<key>ondato_pt-PT.strings</key>
 		<data>
-		JXjQcWxyPkFcmaAkcyPvFboZTCM=
+		yDKSIFtgvPZugRtYGQ+Jvh3VzVw=
 		</data>
 		<key>ondato_ro-RO.strings</key>
 		<data>
-		eqr/bhlXPyA8CCbrI2Isv4ndTSU=
+		7wlRadqf+7g6Ehxuo4Fss/VgVgk=
 		</data>
 		<key>ondato_ru-RU.strings</key>
 		<data>
-		qa2X2YPuLUwa5HFxzNcdfnbwMMY=
+		hEanX+L89YTN9pjPCIzkg/oEvN4=
 		</data>
 		<key>ondato_sk-SK.strings</key>
 		<data>
-		7pnYWYnmO9IYNPdNwxfob1T+LYA=
+		zrrTIXYS94I10paPojaOLZj1Zno=
 		</data>
 		<key>ondato_sl-SI.strings</key>
 		<data>
-		T63n7aY+W9pPx1lAFRl1GSc5ba0=
+		HXNKO7sBBuybck4pNxCWggHdSSQ=
 		</data>
 		<key>ondato_sq-AL.strings</key>
 		<data>
-		JXiMZ0+dD/X6DGKH/PMLSRqdVkY=
+		fGYjSFw/0GU59XNX4106pQzMaXo=
 		</data>
 		<key>ondato_sv-SE.strings</key>
 		<data>
-		10AssRaTRnGHBNcINJmTmJHAVlM=
+		o/FSYfUjlTRBAPerBX1B2e2fwXM=
 		</data>
 		<key>ondato_th-TH.strings</key>
 		<data>
-		FKBAwsHePHgi6OmtndzLdGBAQe8=
+		wKdhpVAwCqXvMFVmVqV2JSy/k9Q=
 		</data>
 		<key>ondato_uk-UA.strings</key>
 		<data>
-		TIqFoSnofDQrF4bw15HxwCeJTeY=
+		xc8X0dmpiioofp0+lhS4kS791rw=
 		</data>
 		<key>ondato_vi-VN.strings</key>
 		<data>
-		NZhqztHxoSF3bVH8/PYabR+Tvu4=
+		bMquE61W+mRRvfG9LIMn7XtQqmY=
 		</data>
 		<key>ondato_zh-CN.strings</key>
 		<data>
-		AG82U5VjeEnK7QkcQKuuLvnzLoA=
+		nUUpOjudUpdKA/B/ZQmROGpaI0Y=
 		</data>
 		<key>uncertain_age.json</key>
 		<data>
@@ -335,28 +335,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			LOI9GNSg1Qk5kf+Mm9Fwk7ecKtSXFMchCoFEO2EbrFk=
+			a7GobGfyHdkzCuhZIwwaLXH4ra/YkMFVqk1uzel81aY=
 			</data>
 		</dict>
 		<key>GuidePageItemViewController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FVVt+m/BQjQBx0UP1mjdqGFJ7tBgiad1dyzeRh47vuQ=
+			d5sSUrMZm+v5n8oElphOMR9DS3FgTlY44FITCncLM2k=
 			</data>
 		</dict>
 		<key>GuidePopupViewController.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			jD3SA7V6+QUaG9bKMO58LDwOyZOyNV++C7mZh1fl2AI=
+			YyBqGYUush2QZ+Bo4tsc/CRalktpeQeI97ZFbqwH08s=
 			</data>
 		</dict>
 		<key>Headers/OndatoSDK-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			pwYSvZJfXaconCiatSoch6/jLVbXGJXkE4GYfhAI920=
+			LTbnv53hHkNPs/3hsgI3pVToA7e+1lhmIF1KgcMEbXw=
 			</data>
 		</dict>
 		<key>Headers/OndatoSDK.h</key>
@@ -370,7 +370,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			jjj0Shg5aUWsNNiR8o3TC0GOH2DRh9Tx6j9y/nMfMLU=
+			flOdyojcMUM9DL9VdMCSNF+r+hnZyZaiPO5o9mIVWgA=
 			</data>
 		</dict>
 		<key>LogsTableViewCell.nib</key>
@@ -391,35 +391,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Mib4wgbepKH12uCUEtIzjiyLBYe1W6GofbmjhjWPYlE=
+			ZIssLLLPDF1zxfF8EZlwlQAH3Q2bb68UDdqnroJ8M1c=
 			</data>
 		</dict>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			BXLoH8nGZL1b4yZCoj4CcE5npdUMGfaHTzhmJZq7Szc=
+			rDLhSRF7Dp8eA20dR0PVzXgna1+BVuMxXzrBDDGhd7I=
 			</data>
 		</dict>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Cc9U7+fIdZ5j/TP72PRfp3zkggS4Jj7jlE/6Ml9GTEE=
+			q5pTZeXXf+Ow7x5lT/BguJ9zlfFDfTs/Pmo6qTWAqGY=
 			</data>
 		</dict>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			FWXrBh8uWItOgknlEFl/F2bT7dCY/DPjx/4TtEmDdBc=
+			X17V1MeAL9jfSXCiZKjsPUo94svGP1pGFeLKCdZA/Is=
 			</data>
 		</dict>
 		<key>Modules/OndatoSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mPynxrAFKskgEsXIEfHYLmAKZIuuM6Cle/F5gpvBt4w=
+			l2PMSkk4E8EIMSXVU7qouqqxi6QeXdmEQZKbjsB6qqk=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -433,14 +433,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			nK4TSyyZqENhZNZYA/Ol6ueADjx982zUARDzOei3bf4=
-			</data>
-		</dict>
-		<key>Ondato-UIConfiguration.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			EQmOoBt2b1Co5YEoIMq95sMOTkCUJO+gDggWgn0E6yA=
+			+7PeMHAlrtWfHgCEYSm8aR9ZEOfvsis5b45BygUwTuM=
 			</data>
 		</dict>
 		<key>OndatoLoadingViewController.nib</key>
@@ -468,7 +461,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			OZuUn89I7S1M3IiJzzMHhJaHdb83d62jcU5XiTZIPf0=
+			DHiJifSwcmirlMwV1YvTOlZ0UDHhTaXI+pvJcxQu428=
 			</data>
 		</dict>
 		<key>ResultScreen.nib</key>
@@ -576,6 +569,13 @@
 			Z7VYs+KcthuCoi4VthizWp7lKuP5CVzPZE8IbenikJ4=
 			</data>
 		</dict>
+		<key>animation_session-expiration.json</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			/qJ8cbZz2S9oGWAODKZ6pTEb7a13yp/MNsBkX/Y+4jY=
+			</data>
+		</dict>
 		<key>animation_waiting-page.json</key>
 		<dict>
 			<key>hash2</key>
@@ -671,217 +671,217 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			parb0TamT3fKhfXU7R3izG7EqhO/XBJAa0Wmhd8uhqM=
+			Yz7lsMcpuLD/edtmJH4smxkIkW5GW3Ovi0K43XqZtaI=
 			</data>
 		</dict>
 		<key>ondato_ca-ES.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			afZwcTSoi+mQvoblufdd9lK3du0mbTIbnzCalpNJIrg=
+			G/PEZvqG1a3bFM5W0yk0ZNKCMNVPQSI2vej2YB1o4nQ=
 			</data>
 		</dict>
 		<key>ondato_cs-CZ.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			F0ZXPhUr4v+vOslQQ56Xw9/FK0qzq+p/wWUtvvZpyyk=
+			tJI3uorcSvj3XY6n1tPV1zpgBHaBGahPAGIdpGumeU0=
 			</data>
 		</dict>
 		<key>ondato_da-DK.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			o8Ns0zeLVMh+LRIOKEPT/+5tpGeFdhgUHnEhV7OJXIU=
+			7R833Id42DB4mGvohk//1fhqX9D8x2Ged9HRmGs0d8c=
 			</data>
 		</dict>
 		<key>ondato_de-DE.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RQHiRRYmM/9L50qT2I46iXboqJ/87dBC8dpv1VRRhHM=
+			eHRAprlhDU28VB8XRpkwZ+IsWUwpnT5E7g7Ge+LUMw8=
 			</data>
 		</dict>
 		<key>ondato_el-GR.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			B2nFAWLd1HWDfWRjccluuShIL2pNoHbM3NNWRdrv3ng=
+			Sf7tOc0I+NbraZXAjq5azxQOAIDRt7emYS31ED9spcM=
 			</data>
 		</dict>
 		<key>ondato_en-GB.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			soI9Wus/yp+AIH+4LZq20o/A+uNOAzLIsmAT6SQ5MtQ=
+			neYzgQsICZtUH73QaEUh5n9fgW4KfDhCBIifJTisWl0=
 			</data>
 		</dict>
 		<key>ondato_es-ES.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1ragKNWOjjCV4+2h/JbVjNpzMrqVrOEQ4Zjn3nKheY4=
+			0x0FI+cJ5ZDxQtLGtQh8D5rgBikbUQRz/h5sLJ4NHKc=
 			</data>
 		</dict>
 		<key>ondato_et-EE.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZFMKFgsQdzNCDcfwVFurjEA/utz2eNF7ngod3yWmohA=
+			G25AQVQJhm1HalHySsY2D6GQ0lQoMZfwK+2ZFGcgLA8=
 			</data>
 		</dict>
 		<key>ondato_fi-FI.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HalOK2JnD494vqxsH9sa722+qgntunbUSA1bOEkNHhI=
+			qrW5CPdvpZtzIvCrExwq7qF/scwqXYyiK4EeWoEWzN4=
 			</data>
 		</dict>
 		<key>ondato_fr-FR.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vy20aDVN/JradPsUYqPI6OpIQPUo2NcCGaS+XVz7vok=
+			tpQyfQgpV60eKuh7civmeMs4sgcmPRv/QqYw/eDzPp4=
 			</data>
 		</dict>
 		<key>ondato_hr-HR.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			T9UeK1jNe95KoFqlLpzs5VTEw3Wm2LTwLsGmhHXh7YQ=
+			SgGvAU9Y0qmNtSZ7UHgDBXnhn8ug9Fqjr3WvgEXAj1w=
 			</data>
 		</dict>
 		<key>ondato_hu-HU.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2N7EnCCG7BYimzbN71C7LiZuC50ebVX1HL5IKqrUCDc=
+			foHnYRiZ7oqgUAWkGJPp/UBKgLHAwwgE7EqDefTaZIg=
 			</data>
 		</dict>
 		<key>ondato_it-IT.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			LP1W8sJ3QGCHxzC3iDbWEBhVaw2YVrzQOFwNyBCmlzA=
+			XOQUDHXOyZb4iULyDUl49V8mGRQP7QE3SH9yfcwZ/M8=
 			</data>
 		</dict>
 		<key>ondato_ko-KR.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			5gfoga3aYNzoUClovxLZD79Y51+6qeDuQyTRTXASXpc=
+			h2rhPhJV9SfdSexl0kFvRPfGDwdOJBEcWGrcdmv63Nw=
 			</data>
 		</dict>
 		<key>ondato_lt-LT.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mb9Kx3iXx6z/+2jTQZv7vJPqRfiCzJYROYbGLQW17oI=
+			tPtl5IXwkkef0sKD2+FmxAAr3uWnoyjpfuAo0BoFxkA=
 			</data>
 		</dict>
 		<key>ondato_lv-LV.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			K/R9Op1Uya31Fd8+EmGMDOFjhwzZeBHbAFraYgf61So=
+			v1lQsY8ROCGyYSbQDpMFJ3idV6KOYyI2EWstwJUwkao=
 			</data>
 		</dict>
 		<key>ondato_nl-NL.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PmN0wGRT/oK5vpp1rFn2McWsDhte25guXYlA65GaH04=
+			nxfCLZ938efHf+2OPRRMcx7P8ORzJR1ZdIV+MHic/qw=
 			</data>
 		</dict>
 		<key>ondato_pl-PL.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			qxsKqbgqE2ngg/SO5fMGVI4j0YWc3lbFXUpg1Dm6zT8=
+			XcdBLc1UGJsJENHyaqPqiMnjlTU+ois6Mvz+6UQC9Zc=
 			</data>
 		</dict>
 		<key>ondato_pt-BR.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			lxG2mVfOuQRwrAC3gPrBTwxPZrQ5ECMymiUzmOiL7QI=
+			Lpteurlk3PF2LRqhJUoLnyga94Tj4CUGtfdobrEHQsw=
 			</data>
 		</dict>
 		<key>ondato_pt-PT.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gB/rTSg/Q0nx3l/8ue7f7Q4Xwf/88nz7DIAxqD861pw=
+			p4l/wk5i9tXF4eXEw3Fu7kt7cwN+F7zhFJ2iN6B85Kc=
 			</data>
 		</dict>
 		<key>ondato_ro-RO.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			j2QiF125KEumu7MbAOznoymhYYS+/W/FNYuvHiLeOJA=
+			/p30omly8q4tVk5P7YWkkhekuLw+o7SRR1meotcY7qk=
 			</data>
 		</dict>
 		<key>ondato_ru-RU.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			P1Q2RALES2HHHoAG4XUkjYSW3ZAbSOcpDjZ0tskU2Gw=
+			+maeaoupOAPgK4lxnVk2TI8Rb+2m1OlAhjHJExmL5rw=
 			</data>
 		</dict>
 		<key>ondato_sk-SK.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WJdKclLOVX/ocQoCK3X7dUdUwq3nKfs5Uv3afR7lFYk=
+			Von6v4UFRAaDbfUPz6AzMfe3fh0/QIZCUQmgNldG+Wg=
 			</data>
 		</dict>
 		<key>ondato_sl-SI.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			9DG6mDKGbLyB7CMU2iwu9lbXGeglsq7C4WB9EIniHHY=
+			brxbGKgNPMhcHWQ4idI31bSeddA/RD2OPGw2Q3lqIT4=
 			</data>
 		</dict>
 		<key>ondato_sq-AL.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			rtn4CXCppLpGQWD6Q2Ao1RotQ7TKSXdC3QEdqESpw0I=
+			0ybezSVJahjdC9OV1cJXOmk9viD42P7SFeB6l6e783w=
 			</data>
 		</dict>
 		<key>ondato_sv-SE.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2lA+K0dFRKWYnDaVeykWIqkcIZ/yvAjZ5cwOCJjIX1Q=
+			cw7cfqFAfyLWfL0/9OuT8uiPk0Na6eblvpr+mrroIY8=
 			</data>
 		</dict>
 		<key>ondato_th-TH.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ia4kW81DeQGlAzI5HpQAqy7ZZpL2Wahc5baNzWEzD+w=
+			5iUgv7cNUy/8nTo+5DcfVE+XEcLKW6zXPisN+kdTWOA=
 			</data>
 		</dict>
 		<key>ondato_uk-UA.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			q/2zCNA/+xzuLghttpn686rvb8dGo07dusLvJjK8R8M=
+			gBFaXoyVKsEcv6SHnhTTeFVWd9i4u57xoH0jhLnR/hk=
 			</data>
 		</dict>
 		<key>ondato_vi-VN.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			mbOQwUZLwynoA314CByomOVhjL4kcUAivpr6PqvUZno=
+			9WLINffhvnO4JQNXANQlJvs/5TbjqoqP+VjlAbYD8y4=
 			</data>
 		</dict>
 		<key>ondato_zh-CN.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			HSpIJ91j7pjvd8um5pn5PlOe7YExn1oYvWTH2N2vj3g=
+			6PKr4Blshxq/ShuCO9s/be1B0FefrWWdHcXWSrTfCDQ=
 			</data>
 		</dict>
 		<key>uncertain_age.json</key>

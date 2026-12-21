@@ -10,7 +10,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		ESkhqrCaxiq38tcwxBAJQdYNpfs=
+		U4p1XLAUScqzQS5oAfszjviTwnI=
 		</data>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
@@ -18,19 +18,19 @@
 		</data>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		CNLp9Qkv5PjB9Iz3BwyaYIva4Lk=
+		HdTmi4W3L6MCCCkD3WeVtGvJgp8=
 		</data>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		1wiRZ4p1q4TjMSBNz2OE/2fZm3Q=
+		6HGxeGLvv694MJvm5yR/K409Fl4=
 		</data>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		CNLp9Qkv5PjB9Iz3BwyaYIva4Lk=
+		HdTmi4W3L6MCCCkD3WeVtGvJgp8=
 		</data>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Z4a9KnZcpRpJaRcW8INE/ZSFxTE=
+		wexuuKMqgCrZ6bqKBCHQc9VCBHQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -57,28 +57,28 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			g55/JtdxbV06Y5H7CyCz//RA23XD98rDK87QxKLvA/w=
+			0pEMfn5G/hM0I3oMqwdU+gn9+I4SAjt9AriP/6Z+0qU=
 			</data>
 		</dict>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			R1bNxwZ+E8fELK+rRrMqF3+K2ADWLFkB3aPoY/ABVqE=
+			g9HFU/UeJuEdUgScSEagn3QOognG7QaaLfmhwTSCvS4=
 			</data>
 		</dict>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			g55/JtdxbV06Y5H7CyCz//RA23XD98rDK87QxKLvA/w=
+			0pEMfn5G/hM0I3oMqwdU+gn9+I4SAjt9AriP/6Z+0qU=
 			</data>
 		</dict>
 		<key>Modules/OndatoScreenRecorder.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			N4N6tKAZoiVKetapzQf/7cKlKD5ZRcUXmQh3Tb4R0sw=
+			rrvAgxPVkGo71F7T9FWDy/LlVg0pgHAz7B4q4aC2jc8=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
