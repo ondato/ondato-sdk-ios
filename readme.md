@@ -99,7 +99,7 @@ Without the URL scheme, providers that are confirmed in another app on the same 
 
 The SDK is distributed with Swift Package Manager. In Xcode, go to **File → Add Package Dependencies…**, enter `https://github.com/ondato/ondato-sdk-ios` and add the package products you need to your app target. In a `Package.swift`:
 ```swift
-.package(url: "https://github.com/ondato/ondato-sdk-ios", from: "3.7.0")
+.package(url: "https://github.com/ondato/ondato-sdk-ios", from: "3.7.1")
 ```
 
 > [!IMPORTANT]
@@ -139,7 +139,7 @@ To debug the face capture step, replace the FaceTec framework with FaceTec's dev
 
    | SDK version | FaceTec SDK | Development framework |
    |---|---|---|
-   | 3.7.0 | 10.1.33 | [`FaceTecSDKForDevelopment-10.1.33.zip`](https://github.com/ondato/ondato-sdk-ios/releases/download/3.7.0/FaceTecSDKForDevelopment.xcframework.zip) |
+   | 3.7.0 – 3.7.1 | 10.1.33 | [`FaceTecSDKForDevelopment-10.1.33.zip`](https://github.com/ondato/ondato-sdk-ios/releases/download/3.7.0/FaceTecSDKForDevelopment.xcframework.zip) |
    | 3.6.3 | 9.7.147 | [`FaceTecSDKForDevelopment-9.7.147.zip`](https://github.com/ondato/ondato-sdk-ios/releases/download/3.6.3/FaceTecSDKForDevelopment-9.7.147.zip) |
    | 3.6.0 – 3.6.2 | 9.7.137 | [`FaceTecSDKForDevelopment-9.7.137.zip`](https://github.com/ondato/ondato-sdk-ios/releases/download/3.6.2/FaceTecSDKForDevelopment-9.7.137.zip) |
 
@@ -663,7 +663,8 @@ Depending on your account configuration settings you will use some of document t
         case back 
         case frontCover 
         case dataPage 
-        case blankPages 
+        case blankPages
+        case topPage 
 }
 ```
 ```swift

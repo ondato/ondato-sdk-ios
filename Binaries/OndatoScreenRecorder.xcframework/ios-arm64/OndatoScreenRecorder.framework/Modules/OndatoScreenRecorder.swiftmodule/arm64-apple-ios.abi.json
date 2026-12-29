@@ -1397,28 +1397,28 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DataLayer\/OndatoScreenRecordingFileUtil.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DataLayer\/OndatoScreenRecordingFileUtil.swift",
       "kind": "StringLiteral",
       "offset": 210,
       "length": 18,
       "value": "\"ScreenRecordings\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DomainLayer\/Private\/OndatoScreenRecorderConfiguration.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DomainLayer\/Private\/OndatoScreenRecorderConfiguration.swift",
       "kind": "IntegerLiteral",
       "offset": 60,
       "length": 6,
       "value": "250000"
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DomainLayer\/Private\/OndatoScreenRecorderConfiguration.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DomainLayer\/Private\/OndatoScreenRecorderConfiguration.swift",
       "kind": "FloatLiteral",
       "offset": 100,
       "length": 3,
       "value": "1.0"
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DomainLayer\/Private\/OndatoScreenRecordingAssetWriter.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoScreenRecorder\/OndatoScreenRecorder\/DomainLayer\/Private\/OndatoScreenRecordingAssetWriter.swift",
       "kind": "BooleanLiteral",
       "offset": 1410,
       "length": 5,

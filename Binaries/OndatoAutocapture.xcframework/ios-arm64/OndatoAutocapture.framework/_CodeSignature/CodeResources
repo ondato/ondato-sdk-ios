@@ -6,11 +6,11 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		QxfAzu81uDsgTfGRm70hovKshsc=
+		w0ar7EslRRVTPBV/C4j80wzFFjM=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		Z2kPNNDNlULKc+HRaB95GOCkoxc=
+		nhBz00xgttKlWIn1pls5S7hFS3g=
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -26,7 +26,7 @@
 		</data>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		TDmqfTPXvA1Y1WZQb+tYhkqOnIU=
+		SDusmIX86Bmb/DVJTCvUCZOsAQI=
 		</data>
 		<key>encryptedModel.bin</key>
 		<data>
@@ -39,7 +39,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			lPmUL323bVrhhk7cmtjvu1zJPCGcaaqkYZHidXQObZU=
+			PJSKqIiQVbtnV4xKdbY/4/cmFBh59wqfdd9qGZ3buEQ=
 			</data>
 		</dict>
 		<key>Modules/OndatoAutocapture.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -67,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			RqhyP7N8FDra+wQMz0O1DLMs1X+wlS4iCInGKYJG4sA=
+			bGkZRtFM05CgOrf4lpu9N9RJ8QHvhKysIvfx6537oTk=
 			</data>
 		</dict>
 		<key>encryptedModel.bin</key>
