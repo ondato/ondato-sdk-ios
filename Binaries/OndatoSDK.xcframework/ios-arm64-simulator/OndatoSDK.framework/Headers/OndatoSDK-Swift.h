@@ -436,6 +436,7 @@ typedef SWIFT_ENUM_NAMED(NSInteger, OndatoDocumentPart, "OndatoDocumentPart", op
   OndatoDocumentPartFrontCover = 2,
   OndatoDocumentPartDataPage = 3,
   OndatoDocumentPartBlankPages = 4,
+  OndatoDocumentPartTopPage = 5,
 };
 
 typedef SWIFT_ENUM_NAMED(NSInteger, OndatoDocumentType, "OndatoDocumentType", open) {

@@ -123,6 +123,7 @@ extension Foundation::Bundle {
   case frontCover = 2
   case dataPage = 3
   case blankPages = 4
+  case topPage = 5
   public init(from decoder: any Swift::Decoder) throws
   public init?(rawValue: Swift::Int)
   public typealias RawValue = Swift::Int

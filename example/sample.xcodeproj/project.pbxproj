@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		4A9ABEBC30D03CA7004E1557 /* OndatoSDK in Frameworks */ = {isa = PBXBuildFile; productRef = 4A9ABEBD30D03CA7004E1557 /* OndatoSDK */; };
+		C8C11F2A30E3D94C00E92722 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8C11F2930E3D93B00E92722 /* SceneDelegate.swift */; };
 		E96D1EF7264AA0140080C9F3 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96D1EF6264AA0140080C9F3 /* AppDelegate.swift */; };
 		E96D1EFB264AA0140080C9F3 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E96D1EFA264AA0140080C9F3 /* ViewController.swift */; };
 		E96D1EFE264AA0140080C9F3 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E96D1EFC264AA0140080C9F3 /* Main.storyboard */; };
@@ -16,6 +17,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		C8C11F2930E3D93B00E92722 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		E96D1EF3264AA0140080C9F3 /* sample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = sample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		E96D1EF6264AA0140080C9F3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		E96D1EFA264AA0140080C9F3 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -56,6 +58,7 @@
 		E96D1EF5264AA0140080C9F3 /* sample */ = {
 			isa = PBXGroup;
 			children = (
+				C8C11F2930E3D93B00E92722 /* SceneDelegate.swift */,
 				E96D1EFA264AA0140080C9F3 /* ViewController.swift */,
 				E96D1EF6264AA0140080C9F3 /* AppDelegate.swift */,
 				E96D1EFC264AA0140080C9F3 /* Main.storyboard */,
@@ -167,6 +170,7 @@
 			files = (
 				E96D1EFB264AA0140080C9F3 /* ViewController.swift in Sources */,
 				E96D1EF7264AA0140080C9F3 /* AppDelegate.swift in Sources */,
+				C8C11F2A30E3D94C00E92722 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

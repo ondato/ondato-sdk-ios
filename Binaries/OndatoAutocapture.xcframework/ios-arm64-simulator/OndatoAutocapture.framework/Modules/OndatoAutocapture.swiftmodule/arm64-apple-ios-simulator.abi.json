@@ -832,56 +832,56 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Input.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Input.swift",
       "kind": "StringLiteral",
       "offset": 172,
       "length": 8,
       "value": "\"images\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Input.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Input.swift",
       "kind": "StringLiteral",
       "offset": 225,
       "length": 19,
       "value": "\"orig_target_sizes\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
       "kind": "StringLiteral",
       "offset": 278,
       "length": 8,
       "value": "\"scores\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
       "kind": "StringLiteral",
       "offset": 324,
       "length": 8,
       "value": "\"labels\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
       "kind": "StringLiteral",
       "offset": 374,
       "length": 11,
       "value": "\"keypoints\""
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
       "kind": "IntegerLiteral",
       "offset": 440,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Autocapture+Model+Output.swift",
       "kind": "IntegerLiteral",
       "offset": 498,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/vilmantas.basinovas\/Documents\/dev\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Matrix.swift",
+      "filePath": "\/Users\/jekaterina.mazec\/ForkGit\/idv-sdk-ios\/OndatoAutocapture\/OndatoAutocapture\/Autocapture\/Matrix.swift",
       "kind": "BooleanLiteral",
       "offset": 1883,
       "length": 4,
